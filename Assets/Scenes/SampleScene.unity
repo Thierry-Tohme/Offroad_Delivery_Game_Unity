@@ -5274,7 +5274,7 @@ Transform:
   m_GameObject: {fileID: 370520735}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 270, y: 3, z: 0}
+  m_LocalPosition: {x: 257.7, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6260,7 +6260,7 @@ GameObject:
   - component: {fileID: 423806956}
   - component: {fileID: 423806955}
   m_Layer: 0
-  m_Name: Cargo_Routes
+  m_Name: CargoRoutes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17742,7 +17742,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9999
+  m_SortingOrder: 79
   m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
@@ -19168,8 +19168,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
   UVModule:
     serializedVersion: 2
-    enabled: 0
-    mode: 0
+    enabled: 1
+    mode: 1
     timeMode: 0
     fps: 30
     frameOverTime:
@@ -19287,7 +19287,7 @@ ParticleSystem:
     uvChannelMask: -1
     rowMode: 1
     sprites:
-    - sprite: {fileID: 0}
+    - sprite: {fileID: 5199979006384268662, guid: e1d944e10eb0b454a89b784944c1469f, type: 3}
     flipU: 0
     flipV: 0
   VelocityModule:
@@ -24823,6 +24823,8 @@ MonoBehaviour:
   roadPoints: []
   minPairDistance: 0
   minPlayerDistance: 0
+  previousPackagePoint: -1
+  previousDeliveryPoint: -1
 --- !u!4 &1153291001
 Transform:
   m_ObjectHideFlags: 0
@@ -26817,7 +26819,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1285869289}
-  - component: {fileID: 1285869291}
   - component: {fileID: 1285869290}
   m_Layer: 0
   m_Name: Player_Blue_Empty
@@ -26890,7 +26891,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 64
+  m_SortingOrder: 9999
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1340393029840374365, guid: 37a2b0733a104e74e8cfec4f0c73881d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -26902,26 +26903,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &1285869291
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1285869288}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 987620b648d9d8f48b5f59764935f77f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CargoCollision
-  cargoRoute: {fileID: 423806955}
-  cargoIcon: {fileID: 1408624546}
-  cargoSprites:
-  - {fileID: 129317955035015410, guid: 7af38f15446ee154b8c821d1f2dad3c7, type: 3}
-  - {fileID: 8817873216086710628, guid: 316f41ae67e064a468a3c6e45b6be6e1, type: 3}
-  - {fileID: -8352005978174392734, guid: 1280d06ff89bd52439c5a5551fde4bc9, type: 3}
-  pickupParticles: {fileID: 1027749032}
-  deliveryGoal: 15
 --- !u!1 &1288199763
 GameObject:
   m_ObjectHideFlags: 0
@@ -27992,6 +27973,7 @@ GameObject:
   - component: {fileID: 1324081147}
   - component: {fileID: 1324081146}
   - component: {fileID: 1324081145}
+  - component: {fileID: 1324081148}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -28102,6 +28084,26 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &1324081148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1324081143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 987620b648d9d8f48b5f59764935f77f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CargoCollision
+  cargoRoute: {fileID: 423806955}
+  cargoIcon: {fileID: 1408624546}
+  cargoSprites:
+  - {fileID: 129317955035015410, guid: 7af38f15446ee154b8c821d1f2dad3c7, type: 3}
+  - {fileID: -8352005978174392734, guid: 1280d06ff89bd52439c5a5551fde4bc9, type: 3}
+  - {fileID: 8817873216086710628, guid: 316f41ae67e064a468a3c6e45b6be6e1, type: 3}
+  pickupParticles: {fileID: 1027749032}
+  deliveryGoal: 15
 --- !u!1 &1328633196
 GameObject:
   m_ObjectHideFlags: 0
