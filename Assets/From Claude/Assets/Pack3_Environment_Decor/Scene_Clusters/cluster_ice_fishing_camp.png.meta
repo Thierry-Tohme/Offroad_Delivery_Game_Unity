@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 7300427c4c8ed954789cadedccc117b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1552581965796425959
+    second: cluster_ice_fishing_camp_0
+  - first:
+      213: 4179054465855613448
+    second: cluster_ice_fishing_camp_1
+  - first:
+      213: 6349071133640179557
+    second: cluster_ice_fishing_camp_2
+  - first:
+      213: 6530390930761217532
+    second: cluster_ice_fishing_camp_3
+  - first:
+      213: 9146603455489035432
+    second: cluster_ice_fishing_camp_4
+  - first:
+      213: -3253391414865473152
+    second: cluster_ice_fishing_camp_5
+  - first:
+      213: 8965181081826154523
+    second: cluster_ice_fishing_camp_6
+  - first:
+      213: 2456099720056869527
+    second: cluster_ice_fishing_camp_7
+  - first:
+      213: -1744328694193424992
+    second: cluster_ice_fishing_camp_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 189
+        width: 333
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fb6049dee147ae0800000000000000
+      internalID: -1552581965796425959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 360
+        width: 284
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a655625ebfef930800000000000000
+      internalID: 4179054465855613448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 289
+        width: 176
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f3f46ae8e6c1850800000000000000
+      internalID: 6349071133640179557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_3
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 293
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf57478b3fb90aa50800000000000000
+      internalID: 6530390930761217532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_4
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 168
+        width: 126
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acc8c9c1634fee70800000000000000
+      internalID: 9146603455489035432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_5
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 157
+        width: 59
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08153a1deb1a9d2d0800000000000000
+      internalID: -3253391414865473152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 105
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18dc41c1b8ba6c70800000000000000
+      internalID: 8965181081826154523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 9
+        width: 398
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7921de2bea1d51220800000000000000
+      internalID: 2456099720056869527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ice_fishing_camp_8
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 0
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a574136b46eac7e0800000000000000
+      internalID: -1744328694193424992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_ice_fishing_camp_0: -1552581965796425959
+      cluster_ice_fishing_camp_1: 4179054465855613448
+      cluster_ice_fishing_camp_2: 6349071133640179557
+      cluster_ice_fishing_camp_3: 6530390930761217532
+      cluster_ice_fishing_camp_4: 9146603455489035432
+      cluster_ice_fishing_camp_5: -3253391414865473152
+      cluster_ice_fishing_camp_6: 8965181081826154523
+      cluster_ice_fishing_camp_7: 2456099720056869527
+      cluster_ice_fishing_camp_8: -1744328694193424992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

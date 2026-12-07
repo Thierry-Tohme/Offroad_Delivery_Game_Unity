@@ -1,0 +1,5057 @@
+fileFormatVersion: 2
+guid: 2884a15e6f85a27428ad3b9390441a95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2090395450766396719
+    second: rain_overlay_tile_heavy_0
+  - first:
+      213: -5022663623453257969
+    second: rain_overlay_tile_heavy_1
+  - first:
+      213: -4162391125774625995
+    second: rain_overlay_tile_heavy_2
+  - first:
+      213: 9028121277349432517
+    second: rain_overlay_tile_heavy_3
+  - first:
+      213: 4112952910068514590
+    second: rain_overlay_tile_heavy_4
+  - first:
+      213: 8946255378107563553
+    second: rain_overlay_tile_heavy_5
+  - first:
+      213: -1767280023562503474
+    second: rain_overlay_tile_heavy_6
+  - first:
+      213: -5490709206879958129
+    second: rain_overlay_tile_heavy_7
+  - first:
+      213: -5905236865329522074
+    second: rain_overlay_tile_heavy_8
+  - first:
+      213: -3413242663670582971
+    second: rain_overlay_tile_heavy_9
+  - first:
+      213: -778666776173973253
+    second: rain_overlay_tile_heavy_10
+  - first:
+      213: 1572703160012551201
+    second: rain_overlay_tile_heavy_11
+  - first:
+      213: 1318041391306296983
+    second: rain_overlay_tile_heavy_12
+  - first:
+      213: -2453349054701486949
+    second: rain_overlay_tile_heavy_13
+  - first:
+      213: 8692398409883642884
+    second: rain_overlay_tile_heavy_14
+  - first:
+      213: -422809917476930421
+    second: rain_overlay_tile_heavy_15
+  - first:
+      213: 5111553433459479459
+    second: rain_overlay_tile_heavy_16
+  - first:
+      213: -37225201743907699
+    second: rain_overlay_tile_heavy_17
+  - first:
+      213: -6694359955439296574
+    second: rain_overlay_tile_heavy_18
+  - first:
+      213: 3557572436667449026
+    second: rain_overlay_tile_heavy_19
+  - first:
+      213: -1161295963471707566
+    second: rain_overlay_tile_heavy_20
+  - first:
+      213: 5328118147570248104
+    second: rain_overlay_tile_heavy_21
+  - first:
+      213: -4273576994419253422
+    second: rain_overlay_tile_heavy_22
+  - first:
+      213: 2725364503311589387
+    second: rain_overlay_tile_heavy_23
+  - first:
+      213: -3315931859448970355
+    second: rain_overlay_tile_heavy_24
+  - first:
+      213: -4705105831142695788
+    second: rain_overlay_tile_heavy_25
+  - first:
+      213: 2400875950573918255
+    second: rain_overlay_tile_heavy_26
+  - first:
+      213: -9106997307434320141
+    second: rain_overlay_tile_heavy_27
+  - first:
+      213: 4983497263784825316
+    second: rain_overlay_tile_heavy_28
+  - first:
+      213: 5223753072658096794
+    second: rain_overlay_tile_heavy_29
+  - first:
+      213: -4123614791677234907
+    second: rain_overlay_tile_heavy_30
+  - first:
+      213: -5036871776316047552
+    second: rain_overlay_tile_heavy_31
+  - first:
+      213: -2126366994832782765
+    second: rain_overlay_tile_heavy_32
+  - first:
+      213: -6592132292842606513
+    second: rain_overlay_tile_heavy_33
+  - first:
+      213: -5866950413746476180
+    second: rain_overlay_tile_heavy_34
+  - first:
+      213: -5751827048123000891
+    second: rain_overlay_tile_heavy_35
+  - first:
+      213: -1336417691179805455
+    second: rain_overlay_tile_heavy_36
+  - first:
+      213: 4757683172610881251
+    second: rain_overlay_tile_heavy_37
+  - first:
+      213: -5768264496788528235
+    second: rain_overlay_tile_heavy_38
+  - first:
+      213: -8854315528494831731
+    second: rain_overlay_tile_heavy_39
+  - first:
+      213: -3604541505725747625
+    second: rain_overlay_tile_heavy_40
+  - first:
+      213: -5885165081179215251
+    second: rain_overlay_tile_heavy_41
+  - first:
+      213: 2165137253635337117
+    second: rain_overlay_tile_heavy_42
+  - first:
+      213: -5677677237484069080
+    second: rain_overlay_tile_heavy_43
+  - first:
+      213: -8613861456537217233
+    second: rain_overlay_tile_heavy_44
+  - first:
+      213: -7058411147619803807
+    second: rain_overlay_tile_heavy_45
+  - first:
+      213: 7867855202046023953
+    second: rain_overlay_tile_heavy_46
+  - first:
+      213: -8727628796358792625
+    second: rain_overlay_tile_heavy_47
+  - first:
+      213: -4517640053740218596
+    second: rain_overlay_tile_heavy_48
+  - first:
+      213: -3549137790538344264
+    second: rain_overlay_tile_heavy_49
+  - first:
+      213: 4108525738257295533
+    second: rain_overlay_tile_heavy_50
+  - first:
+      213: 1338306443497317656
+    second: rain_overlay_tile_heavy_51
+  - first:
+      213: 4448989833995768078
+    second: rain_overlay_tile_heavy_52
+  - first:
+      213: 2682678192450875553
+    second: rain_overlay_tile_heavy_53
+  - first:
+      213: 5330401027567479700
+    second: rain_overlay_tile_heavy_54
+  - first:
+      213: -8340095966581101423
+    second: rain_overlay_tile_heavy_55
+  - first:
+      213: 1177044323557765709
+    second: rain_overlay_tile_heavy_56
+  - first:
+      213: 2673600208420948693
+    second: rain_overlay_tile_heavy_57
+  - first:
+      213: -157255023873287402
+    second: rain_overlay_tile_heavy_58
+  - first:
+      213: 6353035474073640587
+    second: rain_overlay_tile_heavy_59
+  - first:
+      213: 5247390918882482718
+    second: rain_overlay_tile_heavy_60
+  - first:
+      213: 5465796244170411577
+    second: rain_overlay_tile_heavy_61
+  - first:
+      213: -4167658156204737992
+    second: rain_overlay_tile_heavy_62
+  - first:
+      213: 1655961817184384662
+    second: rain_overlay_tile_heavy_63
+  - first:
+      213: 7326919108165871568
+    second: rain_overlay_tile_heavy_64
+  - first:
+      213: 3651252567727448922
+    second: rain_overlay_tile_heavy_65
+  - first:
+      213: 8397068087022078756
+    second: rain_overlay_tile_heavy_66
+  - first:
+      213: 995621866180000533
+    second: rain_overlay_tile_heavy_67
+  - first:
+      213: -5935867552358162883
+    second: rain_overlay_tile_heavy_68
+  - first:
+      213: -8296751321988334016
+    second: rain_overlay_tile_heavy_69
+  - first:
+      213: 6115800937669540900
+    second: rain_overlay_tile_heavy_70
+  - first:
+      213: -8451220334944412615
+    second: rain_overlay_tile_heavy_71
+  - first:
+      213: 30514248553897336
+    second: rain_overlay_tile_heavy_72
+  - first:
+      213: -8730335524112607344
+    second: rain_overlay_tile_heavy_73
+  - first:
+      213: 2156475013423765546
+    second: rain_overlay_tile_heavy_74
+  - first:
+      213: -3674919201778819654
+    second: rain_overlay_tile_heavy_75
+  - first:
+      213: 3070960481710320598
+    second: rain_overlay_tile_heavy_76
+  - first:
+      213: 4581907968973467685
+    second: rain_overlay_tile_heavy_77
+  - first:
+      213: 2493809871517913371
+    second: rain_overlay_tile_heavy_78
+  - first:
+      213: -5295207207953124501
+    second: rain_overlay_tile_heavy_79
+  - first:
+      213: 7853771471170454473
+    second: rain_overlay_tile_heavy_80
+  - first:
+      213: 3910012466316574122
+    second: rain_overlay_tile_heavy_81
+  - first:
+      213: -5142089307293146940
+    second: rain_overlay_tile_heavy_82
+  - first:
+      213: -7601386005465466831
+    second: rain_overlay_tile_heavy_83
+  - first:
+      213: 8495158523550566613
+    second: rain_overlay_tile_heavy_84
+  - first:
+      213: 3143455240900306966
+    second: rain_overlay_tile_heavy_85
+  - first:
+      213: -7381686478194628601
+    second: rain_overlay_tile_heavy_86
+  - first:
+      213: -5804648276753393480
+    second: rain_overlay_tile_heavy_87
+  - first:
+      213: -3570226145216267
+    second: rain_overlay_tile_heavy_88
+  - first:
+      213: -517393586248440433
+    second: rain_overlay_tile_heavy_89
+  - first:
+      213: 7093675773921391519
+    second: rain_overlay_tile_heavy_90
+  - first:
+      213: -3127555778022368331
+    second: rain_overlay_tile_heavy_91
+  - first:
+      213: -9092530217661734304
+    second: rain_overlay_tile_heavy_92
+  - first:
+      213: 7294263071111776543
+    second: rain_overlay_tile_heavy_93
+  - first:
+      213: 6316682059194900896
+    second: rain_overlay_tile_heavy_94
+  - first:
+      213: -5384843882788165688
+    second: rain_overlay_tile_heavy_95
+  - first:
+      213: 2593529514385655140
+    second: rain_overlay_tile_heavy_96
+  - first:
+      213: -8975031008089715777
+    second: rain_overlay_tile_heavy_97
+  - first:
+      213: -8886792826666227040
+    second: rain_overlay_tile_heavy_98
+  - first:
+      213: 3884820356025879154
+    second: rain_overlay_tile_heavy_99
+  - first:
+      213: -8692449765566471877
+    second: rain_overlay_tile_heavy_100
+  - first:
+      213: -6642058394835888444
+    second: rain_overlay_tile_heavy_101
+  - first:
+      213: -2841527412118675936
+    second: rain_overlay_tile_heavy_102
+  - first:
+      213: 1328726754543848238
+    second: rain_overlay_tile_heavy_103
+  - first:
+      213: -5791837856081807826
+    second: rain_overlay_tile_heavy_104
+  - first:
+      213: 1033476265813028770
+    second: rain_overlay_tile_heavy_105
+  - first:
+      213: 1430357652794181193
+    second: rain_overlay_tile_heavy_106
+  - first:
+      213: 6740738718173853448
+    second: rain_overlay_tile_heavy_107
+  - first:
+      213: -2955041992284059067
+    second: rain_overlay_tile_heavy_108
+  - first:
+      213: 8048188522224558169
+    second: rain_overlay_tile_heavy_109
+  - first:
+      213: 5207965331795412215
+    second: rain_overlay_tile_heavy_110
+  - first:
+      213: -5388549983109747309
+    second: rain_overlay_tile_heavy_111
+  - first:
+      213: -1433262020310455227
+    second: rain_overlay_tile_heavy_112
+  - first:
+      213: -878894145762429094
+    second: rain_overlay_tile_heavy_113
+  - first:
+      213: 8863991839091164347
+    second: rain_overlay_tile_heavy_114
+  - first:
+      213: 6810846591768361509
+    second: rain_overlay_tile_heavy_115
+  - first:
+      213: -6939683920315904146
+    second: rain_overlay_tile_heavy_116
+  - first:
+      213: 8988999918961010026
+    second: rain_overlay_tile_heavy_117
+  - first:
+      213: -1345349836748422344
+    second: rain_overlay_tile_heavy_118
+  - first:
+      213: 1448750895651624004
+    second: rain_overlay_tile_heavy_119
+  - first:
+      213: 4304584942198010668
+    second: rain_overlay_tile_heavy_120
+  - first:
+      213: 8529075563005313390
+    second: rain_overlay_tile_heavy_121
+  - first:
+      213: -1761932881911894976
+    second: rain_overlay_tile_heavy_122
+  - first:
+      213: -3185228460487221365
+    second: rain_overlay_tile_heavy_123
+  - first:
+      213: -6137167230271442502
+    second: rain_overlay_tile_heavy_124
+  - first:
+      213: -8409175841553101272
+    second: rain_overlay_tile_heavy_125
+  - first:
+      213: 8696819468154471076
+    second: rain_overlay_tile_heavy_126
+  - first:
+      213: -5150244508313857097
+    second: rain_overlay_tile_heavy_127
+  - first:
+      213: 6904755432243320099
+    second: rain_overlay_tile_heavy_128
+  - first:
+      213: 6452932554481135203
+    second: rain_overlay_tile_heavy_129
+  - first:
+      213: -5413032086104749663
+    second: rain_overlay_tile_heavy_130
+  - first:
+      213: -628721502231615392
+    second: rain_overlay_tile_heavy_131
+  - first:
+      213: -3858928813567174959
+    second: rain_overlay_tile_heavy_132
+  - first:
+      213: -7174996881282533409
+    second: rain_overlay_tile_heavy_133
+  - first:
+      213: -1928986226946129745
+    second: rain_overlay_tile_heavy_134
+  - first:
+      213: 7524872133319920765
+    second: rain_overlay_tile_heavy_135
+  - first:
+      213: -6394189566184881976
+    second: rain_overlay_tile_heavy_136
+  - first:
+      213: 5884709876291570328
+    second: rain_overlay_tile_heavy_137
+  - first:
+      213: 6246969424161690617
+    second: rain_overlay_tile_heavy_138
+  - first:
+      213: -2711874042309488322
+    second: rain_overlay_tile_heavy_139
+  - first:
+      213: -1511284604677345580
+    second: rain_overlay_tile_heavy_140
+  - first:
+      213: -2447881124786172999
+    second: rain_overlay_tile_heavy_141
+  - first:
+      213: -7668618246586434868
+    second: rain_overlay_tile_heavy_142
+  - first:
+      213: 3660565972383377216
+    second: rain_overlay_tile_heavy_143
+  - first:
+      213: 5486292343065167299
+    second: rain_overlay_tile_heavy_144
+  - first:
+      213: 3084573760056334826
+    second: rain_overlay_tile_heavy_145
+  - first:
+      213: 2587592226343199311
+    second: rain_overlay_tile_heavy_146
+  - first:
+      213: 3147091291730766700
+    second: rain_overlay_tile_heavy_147
+  - first:
+      213: -4441714019954819765
+    second: rain_overlay_tile_heavy_148
+  - first:
+      213: -7433361439540176049
+    second: rain_overlay_tile_heavy_149
+  - first:
+      213: 3323768267703710334
+    second: rain_overlay_tile_heavy_150
+  - first:
+      213: -4300293265766237330
+    second: rain_overlay_tile_heavy_151
+  - first:
+      213: -6085431316740562958
+    second: rain_overlay_tile_heavy_152
+  - first:
+      213: 5771151297709560176
+    second: rain_overlay_tile_heavy_153
+  - first:
+      213: -4006207865226917334
+    second: rain_overlay_tile_heavy_154
+  - first:
+      213: -5430995227842575511
+    second: rain_overlay_tile_heavy_155
+  - first:
+      213: 8504605156613337880
+    second: rain_overlay_tile_heavy_156
+  - first:
+      213: -4663748247571340510
+    second: rain_overlay_tile_heavy_157
+  - first:
+      213: 8690999396652171374
+    second: rain_overlay_tile_heavy_158
+  - first:
+      213: 4534771127716495790
+    second: rain_overlay_tile_heavy_159
+  - first:
+      213: -5409026975951071817
+    second: rain_overlay_tile_heavy_160
+  - first:
+      213: 8421754968033962826
+    second: rain_overlay_tile_heavy_161
+  - first:
+      213: 6053069385108060121
+    second: rain_overlay_tile_heavy_162
+  - first:
+      213: 6994318549570471967
+    second: rain_overlay_tile_heavy_163
+  - first:
+      213: -131052246407034963
+    second: rain_overlay_tile_heavy_164
+  - first:
+      213: 3380522181414503797
+    second: rain_overlay_tile_heavy_165
+  - first:
+      213: 2360667479210504724
+    second: rain_overlay_tile_heavy_166
+  - first:
+      213: -5680546437070239749
+    second: rain_overlay_tile_heavy_167
+  - first:
+      213: 3298944780591321922
+    second: rain_overlay_tile_heavy_168
+  - first:
+      213: -4391674143965412772
+    second: rain_overlay_tile_heavy_169
+  - first:
+      213: 2103852919999838412
+    second: rain_overlay_tile_heavy_170
+  - first:
+      213: 5255845423525123126
+    second: rain_overlay_tile_heavy_171
+  - first:
+      213: 5398888661932339624
+    second: rain_overlay_tile_heavy_172
+  - first:
+      213: 4788011701171960700
+    second: rain_overlay_tile_heavy_173
+  - first:
+      213: -5237659881074203483
+    second: rain_overlay_tile_heavy_174
+  - first:
+      213: -6756491691577974787
+    second: rain_overlay_tile_heavy_175
+  - first:
+      213: 5298756503697846274
+    second: rain_overlay_tile_heavy_176
+  - first:
+      213: -4714134044069283272
+    second: rain_overlay_tile_heavy_177
+  - first:
+      213: 670222395446647860
+    second: rain_overlay_tile_heavy_178
+  - first:
+      213: 8978980019966230202
+    second: rain_overlay_tile_heavy_179
+  - first:
+      213: 1388043434576260408
+    second: rain_overlay_tile_heavy_180
+  - first:
+      213: -328705093654429784
+    second: rain_overlay_tile_heavy_181
+  - first:
+      213: -5362226425679309802
+    second: rain_overlay_tile_heavy_182
+  - first:
+      213: -1492341984520346497
+    second: rain_overlay_tile_heavy_183
+  - first:
+      213: 3924737240365319129
+    second: rain_overlay_tile_heavy_184
+  - first:
+      213: 253552127982379083
+    second: rain_overlay_tile_heavy_185
+  - first:
+      213: 2151011625486781124
+    second: rain_overlay_tile_heavy_186
+  - first:
+      213: 2674317562048600817
+    second: rain_overlay_tile_heavy_187
+  - first:
+      213: 7502995172157187002
+    second: rain_overlay_tile_heavy_188
+  - first:
+      213: 5526601131987154890
+    second: rain_overlay_tile_heavy_189
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 241
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2f9f4b96c6df2e0800000000000000
+      internalID: -2090395450766396719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 218
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fcac1bb0aeb4ab0800000000000000
+      internalID: -5022663623453257969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 237
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53317fb03573c36c0800000000000000
+      internalID: -4162391125774625995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_3
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 229
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc0f8df7745a4d70800000000000000
+      internalID: 9028121277349432517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 210
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ffa8e51e4241930800000000000000
+      internalID: 4112952910068514590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_5
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 211
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e770afddb772c70800000000000000
+      internalID: 8946255378107563553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 221
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab9e89e2c5977e0800000000000000
+      internalID: -1767280023562503474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 221
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b04fe31151dc3b0800000000000000
+      internalID: -5490709206879958129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 240
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a1e77bb526c0ea0800000000000000
+      internalID: -5905236865329522074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_9
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 224
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541f4bba1e9b1a0d0800000000000000
+      internalID: -3413242663670582971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 222
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf070cf41be9135f0800000000000000
+      internalID: -778666776173973253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_11
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 230
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124bea5013d53d510800000000000000
+      internalID: 1572703160012551201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_12
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 238
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ec21089af9a4210800000000000000
+      internalID: 1318041391306296983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 220
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c3a7c7804f3fdd0800000000000000
+      internalID: -2453349054701486949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_14
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ce84bac4a91a870800000000000000
+      internalID: 8692398409883642884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 229
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c7645ce90e12af0800000000000000
+      internalID: -422809917476930421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_16
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 229
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3d7cbf3c2efe640800000000000000
+      internalID: 5111553433459479459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_17
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 214
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84bc5150efbb7ff0800000000000000
+      internalID: -37225201743907699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_18
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 239
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfd079b61bd813a0800000000000000
+      internalID: -6694359955439296574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceb84648490f5130800000000000000
+      internalID: 3557572436667449026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 222
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2528c2a597f32efe0800000000000000
+      internalID: -1161295963471707566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 194
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9ac33c93741f940800000000000000
+      internalID: 5328118147570248104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_22
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 215
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fdb5fad5431b4c0800000000000000
+      internalID: -4273576994419253422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_23
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 210
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00a85f739072d520800000000000000
+      internalID: 2725364503311589387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 221
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83c42ada817bf1d0800000000000000
+      internalID: -3315931859448970355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_25
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 220
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cde10ec2b14beb0800000000000000
+      internalID: -4705105831142695788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 211
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f289cb7e4ff915120800000000000000
+      internalID: 2400875950573918255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_27
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 219
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe30f723327d9180800000000000000
+      internalID: -9106997307434320141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_28
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 205
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e196039b50f82540800000000000000
+      internalID: 4983497263784825316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_29
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 222
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9224223ebf7e7840800000000000000
+      internalID: 5223753072658096794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_30
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 193
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521388fd13af5c6c0800000000000000
+      internalID: -4123614791677234907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_31
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 216
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fbd715ecf691ab0800000000000000
+      internalID: -5036871776316047552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 191
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a80e2fb70ad72e0800000000000000
+      internalID: -2126366994832782765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_33
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 206
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f403cb43b9a0484a0800000000000000
+      internalID: -6592132292842606513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_34
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 185
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b6fc1eea7649ea0800000000000000
+      internalID: -5866950413746476180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_35
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 193
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7152336c76d20b0800000000000000
+      internalID: -5751827048123000891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_36
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 197
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f41ea5c037147de0800000000000000
+      internalID: -1336417691179805455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_37
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 199
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6335163afa60240800000000000000
+      internalID: 4757683172610881251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_38
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 180
+        width: 9
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932c62700203ffa0800000000000000
+      internalID: -5768264496788528235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_39
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 178
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8727d260f62f1580800000000000000
+      internalID: -8854315528494831731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_40
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 192
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ea01529981afdc0800000000000000
+      internalID: -3604541505725747625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_41
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 188
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aa7c32a81b35ea0800000000000000
+      internalID: -5885165081179215251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_42
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 190
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b26ec5cdc1c0e10800000000000000
+      internalID: 2165137253635337117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_43
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 202
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fd07652a6d431b0800000000000000
+      internalID: -5677677237484069080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_44
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 182
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f279baab4aa657880800000000000000
+      internalID: -8613861456537217233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_45
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 196
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dd673557c7b0e90800000000000000
+      internalID: -7058411147619803807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_46
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 195
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119992ede9c303d60800000000000000
+      internalID: 7867855202046023953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_47
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 181
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a6095c9db31e680800000000000000
+      internalID: -8727628796358792625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_48
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 185
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17dcbd7e4e1e41c0800000000000000
+      internalID: -4517640053740218596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_49
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 150
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b81c00dbfdeebec0800000000000000
+      internalID: -3549137790538344264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_50
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 163
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8206b146a640930800000000000000
+      internalID: 4108525738257295533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_51
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 167
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8152645ae9e929210800000000000000
+      internalID: 1338306443497317656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_52
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 166
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0154a8aeacfdbd30800000000000000
+      internalID: 4448989833995768078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_53
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 164
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0b8b34a99ca3520800000000000000
+      internalID: 2682678192450875553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_54
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 154
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b698e2e7369f940800000000000000
+      internalID: 5330401027567479700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_55
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 165
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ce347f7e6024c80800000000000000
+      internalID: -8340095966581101423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_56
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 169
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42fc867393b55010800000000000000
+      internalID: 1177044323557765709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_57
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 161
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da475669398a1520800000000000000
+      internalID: 2673600208420948693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_58
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 163
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b13e2936151ddf0800000000000000
+      internalID: -157255023873287402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_59
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 156
+        width: 13
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e5d959a148a2850800000000000000
+      internalID: 6353035474073640587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_60
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 182
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ad9952d3a72d840800000000000000
+      internalID: 5247390918882482718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_61
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 171
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e017c99b86adb40800000000000000
+      internalID: 5465796244170411577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_62
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 170
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a3826fcf08926c0800000000000000
+      internalID: -4167658156204737992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_63
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 174
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696b2e2cf782bf610800000000000000
+      internalID: 1655961817184384662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_64
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 169
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7af34fb127ea560800000000000000
+      internalID: 7326919108165871568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_65
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 131
+        width: 12
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53a0ac7ddadba230800000000000000
+      internalID: 3651252567727448922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 163
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b48b18fe0688470800000000000000
+      internalID: 8397068087022078756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_67
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 160
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b3540ffc821dd00800000000000000
+      internalID: 995621866180000533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_68
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 168
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e9ce329ef8f9da0800000000000000
+      internalID: -5935867552358162883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_69
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 180
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef12771a40cdc80800000000000000
+      internalID: -8296751321988334016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_70
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 141
+        width: 12
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c3bc6cc80bfd450800000000000000
+      internalID: 6115800937669540900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_71
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 146
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c9411c1eb37ba80800000000000000
+      internalID: -8451220334944412615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_72
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 143
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d94a12c886c6000800000000000000
+      internalID: 30514248553897336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_73
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 137
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0975b4b981e97d680800000000000000
+      internalID: -8730335524112607344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_74
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 145
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28112669965ded10800000000000000
+      internalID: 2156475013423765546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_75
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 145
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd16bfd470100dc0800000000000000
+      internalID: -3674919201778819654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_76
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 152
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db2b97994e3e9a20800000000000000
+      internalID: 3070960481710320598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_77
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 144
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520f1349505369f30800000000000000
+      internalID: 4581907968973467685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_78
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 148
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1110398ddacb9220800000000000000
+      internalID: 2493809871517913371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_79
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 127
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63bddd7915a386b0800000000000000
+      internalID: -5295207207953124501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_80
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 148
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3463eba833efc60800000000000000
+      internalID: 7853771471170454473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_81
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 160
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadf52a3f97234630800000000000000
+      internalID: 3910012466316574122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_82
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 146
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0257bd401a3a8b0800000000000000
+      internalID: -5142089307293146940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_83
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 147
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138fa9fa3b3728690800000000000000
+      internalID: -7601386005465466831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_84
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 141
+        width: 10
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d80ddafaadd4e570800000000000000
+      internalID: 8495158523550566613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_85
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 149
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618e33903ebcf9b20800000000000000
+      internalID: 3143455240900306966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 6
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708a7e7024bfe8990800000000000000
+      internalID: -7381686478194628601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_87
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 105
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8d70a852fb17fa0800000000000000
+      internalID: -5804648276753393480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_88
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 125
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8b8d2f5e053fff0800000000000000
+      internalID: -3570226145216267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_89
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 135
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85a89a4649d1d8f0800000000000000
+      internalID: -517393586248440433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_90
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 134
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93f060588cc17260800000000000000
+      internalID: 7093675773921391519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_91
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 136
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb91c32790b894d0800000000000000
+      internalID: -3127555778022368331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_92
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 125
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06264caf0f7d0d180800000000000000
+      internalID: -9092530217661734304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_93
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 124
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f190ed3dd9d6a3560800000000000000
+      internalID: 7294263071111776543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_94
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 108
+        width: 12
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a125699ddc59a750800000000000000
+      internalID: 6316682059194900896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_95
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 108
+        width: 10
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7e97bc4013545b0800000000000000
+      internalID: -5384843882788165688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_96
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 132
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465c27b2a511ef320800000000000000
+      internalID: 2593529514385655140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_97
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 122
+        width: 8
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb42b299d8427380800000000000000
+      internalID: -8975031008089715777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_98
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 132
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aae1162205cba480800000000000000
+      internalID: -8886792826666227040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_99
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 119
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a0129f787a9e530800000000000000
+      internalID: 3884820356025879154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_100
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 118
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31ab772ef63e5780800000000000000
+      internalID: -8692449765566471877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_101
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 134
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6d76eb41ba2d3a0800000000000000
+      internalID: -6642058394835888444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_102
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 129
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e912dafddd098d0800000000000000
+      internalID: -2841527412118675936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_103
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 116
+        width: 9
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bc42081f5907210800000000000000
+      internalID: 1328726754543848238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_104
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 75
+        width: 9
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26759708224f9fa0800000000000000
+      internalID: -5791837856081807826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_105
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 102
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af259b2035a75e00800000000000000
+      internalID: 1033476265813028770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_106
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 113
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9460f84f4b6a9d310800000000000000
+      internalID: 1430357652794181193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_107
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 105
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8077974762aeb8d50800000000000000
+      internalID: 6740738718173853448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_108
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 115
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54acb89e6f49df6d0800000000000000
+      internalID: -2955041992284059067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_109
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 107
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9502290e1d8e0bf60800000000000000
+      internalID: 8048188522224558169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_110
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 109
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4073450e8664840800000000000000
+      internalID: 5207965331795412215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_111
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 107
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d6e4217560835b0800000000000000
+      internalID: -5388549983109747309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_112
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 102
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c265949c70c1ce0800000000000000
+      internalID: -1433262020310455227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_113
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 82
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57f8a65e6a8dc3f0800000000000000
+      internalID: -878894145762429094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_114
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 102
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb48dfc3d99330b70800000000000000
+      internalID: 8863991839091164347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_115
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 107
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a780ac3ecf48e50800000000000000
+      internalID: 6810846591768361509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_116
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 101
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f84141e3a41bf90800000000000000
+      internalID: -6939683920315904146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_117
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 96
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65afafecc75fbc70800000000000000
+      internalID: 8988999918961010026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_118
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 106
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8330bf1937b545de0800000000000000
+      internalID: -1345349836748422344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_119
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 102
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441857834ffa1410800000000000000
+      internalID: 1448750895651624004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_120
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 93
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c233531c235fcbb30800000000000000
+      internalID: 4304584942198010668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_121
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 69
+        width: 8
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61856b190d5d5670800000000000000
+      internalID: 8529075563005313390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_122
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 67
+        width: 11
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04caf87016b5c87e0800000000000000
+      internalID: -1761932881911894976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_123
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 75
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fd13c579bcbc3d0800000000000000
+      internalID: -3185228460487221365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_124
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 77
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1b0809be664daa0800000000000000
+      internalID: -6137167230271442502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_125
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 75
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e4e66302b9c4b80800000000000000
+      internalID: -8409175841553101272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_126
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 63
+        width: 11
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a28c038a3f41b870800000000000000
+      internalID: 8696819468154471076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_127
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 91
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3db8728e7a688b0800000000000000
+      internalID: -5150244508313857097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_128
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 68
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325dfcf8b7e92df50800000000000000
+      internalID: 6904755432243320099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_129
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 87
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ee66d18fb6d8950800000000000000
+      internalID: 6452932554481135203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_130
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 91
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a94fe54ffb01e4b0800000000000000
+      internalID: -5413032086104749663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_131
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 79
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068a5d4ff155647f0800000000000000
+      internalID: -628721502231615392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_132
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 75
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d61fc580b4527ac0800000000000000
+      internalID: -3858928813567174959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_133
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 80
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd77e9ae95a4d6c90800000000000000
+      internalID: -7174996881282533409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_134
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 77
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0414e2f3dda35e0800000000000000
+      internalID: -1928986226946129745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_135
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 75
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c05c63657bd6860800000000000000
+      internalID: 7524872133319920765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_136
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 14
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c08a09a7764347a0800000000000000
+      internalID: -6394189566184881976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_137
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 66
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a87963470baa150800000000000000
+      internalID: 5884709876291570328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_138
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 44
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f352e9e791b1b650800000000000000
+      internalID: 6246969424161690617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_139
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 54
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e315a883dec7d5ad0800000000000000
+      internalID: -2711874042309488322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_140
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 60
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dea0bfb8a6d60be0800000000000000
+      internalID: -1511284604677345580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_141
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 52
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb8cb02611670ed0800000000000000
+      internalID: -2447881124786172999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_142
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 54
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaf226b558939590800000000000000
+      internalID: -7668618246586434868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_143
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 33
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0472bcc7b51fcc230800000000000000
+      internalID: 3660565972383377216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_144
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 63
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5485281d9332c40800000000000000
+      internalID: 5486292343065167299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_145
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 64
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae916a3fd7b9eca20800000000000000
+      internalID: 3084573760056334826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_146
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 59
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42afb29b69f8e320800000000000000
+      internalID: 2587592226343199311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_147
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 57
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b66571bd6bcab20800000000000000
+      internalID: 3147091291730766700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_148
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 60
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d78bec1acdb52c0800000000000000
+      internalID: -4441714019954819765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_149
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 37
+        width: 9
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b1f15872567d890800000000000000
+      internalID: -7433361439540176049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_150
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 62
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72f13021a5602e20800000000000000
+      internalID: 3323768267703710334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_151
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 65
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bbff70f0a4254c0800000000000000
+      internalID: -4300293265766237330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_152
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 56
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff14ac95743c8ba0800000000000000
+      internalID: -6085431316740562958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_153
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 28
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0715305478f371050800000000000000
+      internalID: 5771151297709560176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_154
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 26
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a06c02c271768c0800000000000000
+      internalID: -4006207865226917334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_155
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 47
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9630a9b6d9a31a4b0800000000000000
+      internalID: -5430995227842575511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_156
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 23
+        width: 14
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813b4e2a45d660670800000000000000
+      internalID: 8504605156613337880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_157
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 35
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e8adada9074fb0800000000000000
+      internalID: -4663748247571340510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_158
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 41
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60469487e1ac9870800000000000000
+      internalID: 8690999396652171374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_159
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 29
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea14d3d705ebeee30800000000000000
+      internalID: 4534771127716495790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_160
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 31
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b55ee5af964fe4b0800000000000000
+      internalID: -5409026975951071817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_161
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 45
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bab07e58510e470800000000000000
+      internalID: 8421754968033962826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_162
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 16
+        width: 9
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d778240982d00450800000000000000
+      internalID: 6053069385108060121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_163
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 40
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18c211d9afc01160800000000000000
+      internalID: 6994318549570471967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_164
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 0
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da744ed1da86e2ef0800000000000000
+      internalID: -131052246407034963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_165
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 26
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5754a8263070aee20800000000000000
+      internalID: 3380522181414503797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_166
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 18
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412b823a096c2c020800000000000000
+      internalID: 2360667479210504724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_167
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 25
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf74150cc15aa21b0800000000000000
+      internalID: -5680546437070239749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_168
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 22
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24356c4acc438cd20800000000000000
+      internalID: 3298944780591321922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_169
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 27
+        width: 12
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c528ca752a3ad03c0800000000000000
+      internalID: -4391674143965412772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_170
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 27
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc832448513623d10800000000000000
+      internalID: 2103852919999838412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_171
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 24
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634d397e09380f840800000000000000
+      internalID: 5255845423525123126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_172
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 21
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a17c5c22a4bcea40800000000000000
+      internalID: 5398888661932339624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_173
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 16
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bb4c4364f627240800000000000000
+      internalID: 4788011701171960700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_174
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 22
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4e146a6181057b0800000000000000
+      internalID: -5237659881074203483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_175
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 8
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffdd9b9a9e1c32a0800000000000000
+      internalID: -6756491691577974787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_176
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 26
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200733257f6f88940800000000000000
+      internalID: 5298756503697846274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_177
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 15
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83abcaf3018049eb0800000000000000
+      internalID: -4714134044069283272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_178
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 18
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cdb19b7bb1d4900800000000000000
+      internalID: 670222395446647860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_179
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 15
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeba6761cebb9c70800000000000000
+      internalID: 8978980019966230202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_180
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 22
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d2bba4622534310800000000000000
+      internalID: 1388043434576260408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_181
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afbdd87574307bf0800000000000000
+      internalID: -328705093654429784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_182
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6141c24e97b8595b0800000000000000
+      internalID: -5362226425679309802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_183
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7463413fd22a4be0800000000000000
+      internalID: -1492341984520346497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_184
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 0
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3c8b8d9b7777630800000000000000
+      internalID: 3924737240365319129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_185
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b402f68215cc48300800000000000000
+      internalID: 253552127982379083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_186
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca00e44dade9dd10800000000000000
+      internalID: 2151011625486781124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_187
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fade7e47a51d1520800000000000000
+      internalID: 2674317562048600817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_188
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 0
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab366e34b5eff1860800000000000000
+      internalID: 7502995172157187002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_overlay_tile_heavy_189
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7bd57c27e62bc40800000000000000
+      internalID: 5526601131987154890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rain_overlay_tile_heavy_0: -2090395450766396719
+      rain_overlay_tile_heavy_1: -5022663623453257969
+      rain_overlay_tile_heavy_10: -778666776173973253
+      rain_overlay_tile_heavy_100: -8692449765566471877
+      rain_overlay_tile_heavy_101: -6642058394835888444
+      rain_overlay_tile_heavy_102: -2841527412118675936
+      rain_overlay_tile_heavy_103: 1328726754543848238
+      rain_overlay_tile_heavy_104: -5791837856081807826
+      rain_overlay_tile_heavy_105: 1033476265813028770
+      rain_overlay_tile_heavy_106: 1430357652794181193
+      rain_overlay_tile_heavy_107: 6740738718173853448
+      rain_overlay_tile_heavy_108: -2955041992284059067
+      rain_overlay_tile_heavy_109: 8048188522224558169
+      rain_overlay_tile_heavy_11: 1572703160012551201
+      rain_overlay_tile_heavy_110: 5207965331795412215
+      rain_overlay_tile_heavy_111: -5388549983109747309
+      rain_overlay_tile_heavy_112: -1433262020310455227
+      rain_overlay_tile_heavy_113: -878894145762429094
+      rain_overlay_tile_heavy_114: 8863991839091164347
+      rain_overlay_tile_heavy_115: 6810846591768361509
+      rain_overlay_tile_heavy_116: -6939683920315904146
+      rain_overlay_tile_heavy_117: 8988999918961010026
+      rain_overlay_tile_heavy_118: -1345349836748422344
+      rain_overlay_tile_heavy_119: 1448750895651624004
+      rain_overlay_tile_heavy_12: 1318041391306296983
+      rain_overlay_tile_heavy_120: 4304584942198010668
+      rain_overlay_tile_heavy_121: 8529075563005313390
+      rain_overlay_tile_heavy_122: -1761932881911894976
+      rain_overlay_tile_heavy_123: -3185228460487221365
+      rain_overlay_tile_heavy_124: -6137167230271442502
+      rain_overlay_tile_heavy_125: -8409175841553101272
+      rain_overlay_tile_heavy_126: 8696819468154471076
+      rain_overlay_tile_heavy_127: -5150244508313857097
+      rain_overlay_tile_heavy_128: 6904755432243320099
+      rain_overlay_tile_heavy_129: 6452932554481135203
+      rain_overlay_tile_heavy_13: -2453349054701486949
+      rain_overlay_tile_heavy_130: -5413032086104749663
+      rain_overlay_tile_heavy_131: -628721502231615392
+      rain_overlay_tile_heavy_132: -3858928813567174959
+      rain_overlay_tile_heavy_133: -7174996881282533409
+      rain_overlay_tile_heavy_134: -1928986226946129745
+      rain_overlay_tile_heavy_135: 7524872133319920765
+      rain_overlay_tile_heavy_136: -6394189566184881976
+      rain_overlay_tile_heavy_137: 5884709876291570328
+      rain_overlay_tile_heavy_138: 6246969424161690617
+      rain_overlay_tile_heavy_139: -2711874042309488322
+      rain_overlay_tile_heavy_14: 8692398409883642884
+      rain_overlay_tile_heavy_140: -1511284604677345580
+      rain_overlay_tile_heavy_141: -2447881124786172999
+      rain_overlay_tile_heavy_142: -7668618246586434868
+      rain_overlay_tile_heavy_143: 3660565972383377216
+      rain_overlay_tile_heavy_144: 5486292343065167299
+      rain_overlay_tile_heavy_145: 3084573760056334826
+      rain_overlay_tile_heavy_146: 2587592226343199311
+      rain_overlay_tile_heavy_147: 3147091291730766700
+      rain_overlay_tile_heavy_148: -4441714019954819765
+      rain_overlay_tile_heavy_149: -7433361439540176049
+      rain_overlay_tile_heavy_15: -422809917476930421
+      rain_overlay_tile_heavy_150: 3323768267703710334
+      rain_overlay_tile_heavy_151: -4300293265766237330
+      rain_overlay_tile_heavy_152: -6085431316740562958
+      rain_overlay_tile_heavy_153: 5771151297709560176
+      rain_overlay_tile_heavy_154: -4006207865226917334
+      rain_overlay_tile_heavy_155: -5430995227842575511
+      rain_overlay_tile_heavy_156: 8504605156613337880
+      rain_overlay_tile_heavy_157: -4663748247571340510
+      rain_overlay_tile_heavy_158: 8690999396652171374
+      rain_overlay_tile_heavy_159: 4534771127716495790
+      rain_overlay_tile_heavy_16: 5111553433459479459
+      rain_overlay_tile_heavy_160: -5409026975951071817
+      rain_overlay_tile_heavy_161: 8421754968033962826
+      rain_overlay_tile_heavy_162: 6053069385108060121
+      rain_overlay_tile_heavy_163: 6994318549570471967
+      rain_overlay_tile_heavy_164: -131052246407034963
+      rain_overlay_tile_heavy_165: 3380522181414503797
+      rain_overlay_tile_heavy_166: 2360667479210504724
+      rain_overlay_tile_heavy_167: -5680546437070239749
+      rain_overlay_tile_heavy_168: 3298944780591321922
+      rain_overlay_tile_heavy_169: -4391674143965412772
+      rain_overlay_tile_heavy_17: -37225201743907699
+      rain_overlay_tile_heavy_170: 2103852919999838412
+      rain_overlay_tile_heavy_171: 5255845423525123126
+      rain_overlay_tile_heavy_172: 5398888661932339624
+      rain_overlay_tile_heavy_173: 4788011701171960700
+      rain_overlay_tile_heavy_174: -5237659881074203483
+      rain_overlay_tile_heavy_175: -6756491691577974787
+      rain_overlay_tile_heavy_176: 5298756503697846274
+      rain_overlay_tile_heavy_177: -4714134044069283272
+      rain_overlay_tile_heavy_178: 670222395446647860
+      rain_overlay_tile_heavy_179: 8978980019966230202
+      rain_overlay_tile_heavy_18: -6694359955439296574
+      rain_overlay_tile_heavy_180: 1388043434576260408
+      rain_overlay_tile_heavy_181: -328705093654429784
+      rain_overlay_tile_heavy_182: -5362226425679309802
+      rain_overlay_tile_heavy_183: -1492341984520346497
+      rain_overlay_tile_heavy_184: 3924737240365319129
+      rain_overlay_tile_heavy_185: 253552127982379083
+      rain_overlay_tile_heavy_186: 2151011625486781124
+      rain_overlay_tile_heavy_187: 2674317562048600817
+      rain_overlay_tile_heavy_188: 7502995172157187002
+      rain_overlay_tile_heavy_189: 5526601131987154890
+      rain_overlay_tile_heavy_19: 3557572436667449026
+      rain_overlay_tile_heavy_2: -4162391125774625995
+      rain_overlay_tile_heavy_20: -1161295963471707566
+      rain_overlay_tile_heavy_21: 5328118147570248104
+      rain_overlay_tile_heavy_22: -4273576994419253422
+      rain_overlay_tile_heavy_23: 2725364503311589387
+      rain_overlay_tile_heavy_24: -3315931859448970355
+      rain_overlay_tile_heavy_25: -4705105831142695788
+      rain_overlay_tile_heavy_26: 2400875950573918255
+      rain_overlay_tile_heavy_27: -9106997307434320141
+      rain_overlay_tile_heavy_28: 4983497263784825316
+      rain_overlay_tile_heavy_29: 5223753072658096794
+      rain_overlay_tile_heavy_3: 9028121277349432517
+      rain_overlay_tile_heavy_30: -4123614791677234907
+      rain_overlay_tile_heavy_31: -5036871776316047552
+      rain_overlay_tile_heavy_32: -2126366994832782765
+      rain_overlay_tile_heavy_33: -6592132292842606513
+      rain_overlay_tile_heavy_34: -5866950413746476180
+      rain_overlay_tile_heavy_35: -5751827048123000891
+      rain_overlay_tile_heavy_36: -1336417691179805455
+      rain_overlay_tile_heavy_37: 4757683172610881251
+      rain_overlay_tile_heavy_38: -5768264496788528235
+      rain_overlay_tile_heavy_39: -8854315528494831731
+      rain_overlay_tile_heavy_4: 4112952910068514590
+      rain_overlay_tile_heavy_40: -3604541505725747625
+      rain_overlay_tile_heavy_41: -5885165081179215251
+      rain_overlay_tile_heavy_42: 2165137253635337117
+      rain_overlay_tile_heavy_43: -5677677237484069080
+      rain_overlay_tile_heavy_44: -8613861456537217233
+      rain_overlay_tile_heavy_45: -7058411147619803807
+      rain_overlay_tile_heavy_46: 7867855202046023953
+      rain_overlay_tile_heavy_47: -8727628796358792625
+      rain_overlay_tile_heavy_48: -4517640053740218596
+      rain_overlay_tile_heavy_49: -3549137790538344264
+      rain_overlay_tile_heavy_5: 8946255378107563553
+      rain_overlay_tile_heavy_50: 4108525738257295533
+      rain_overlay_tile_heavy_51: 1338306443497317656
+      rain_overlay_tile_heavy_52: 4448989833995768078
+      rain_overlay_tile_heavy_53: 2682678192450875553
+      rain_overlay_tile_heavy_54: 5330401027567479700
+      rain_overlay_tile_heavy_55: -8340095966581101423
+      rain_overlay_tile_heavy_56: 1177044323557765709
+      rain_overlay_tile_heavy_57: 2673600208420948693
+      rain_overlay_tile_heavy_58: -157255023873287402
+      rain_overlay_tile_heavy_59: 6353035474073640587
+      rain_overlay_tile_heavy_6: -1767280023562503474
+      rain_overlay_tile_heavy_60: 5247390918882482718
+      rain_overlay_tile_heavy_61: 5465796244170411577
+      rain_overlay_tile_heavy_62: -4167658156204737992
+      rain_overlay_tile_heavy_63: 1655961817184384662
+      rain_overlay_tile_heavy_64: 7326919108165871568
+      rain_overlay_tile_heavy_65: 3651252567727448922
+      rain_overlay_tile_heavy_66: 8397068087022078756
+      rain_overlay_tile_heavy_67: 995621866180000533
+      rain_overlay_tile_heavy_68: -5935867552358162883
+      rain_overlay_tile_heavy_69: -8296751321988334016
+      rain_overlay_tile_heavy_7: -5490709206879958129
+      rain_overlay_tile_heavy_70: 6115800937669540900
+      rain_overlay_tile_heavy_71: -8451220334944412615
+      rain_overlay_tile_heavy_72: 30514248553897336
+      rain_overlay_tile_heavy_73: -8730335524112607344
+      rain_overlay_tile_heavy_74: 2156475013423765546
+      rain_overlay_tile_heavy_75: -3674919201778819654
+      rain_overlay_tile_heavy_76: 3070960481710320598
+      rain_overlay_tile_heavy_77: 4581907968973467685
+      rain_overlay_tile_heavy_78: 2493809871517913371
+      rain_overlay_tile_heavy_79: -5295207207953124501
+      rain_overlay_tile_heavy_8: -5905236865329522074
+      rain_overlay_tile_heavy_80: 7853771471170454473
+      rain_overlay_tile_heavy_81: 3910012466316574122
+      rain_overlay_tile_heavy_82: -5142089307293146940
+      rain_overlay_tile_heavy_83: -7601386005465466831
+      rain_overlay_tile_heavy_84: 8495158523550566613
+      rain_overlay_tile_heavy_85: 3143455240900306966
+      rain_overlay_tile_heavy_86: -7381686478194628601
+      rain_overlay_tile_heavy_87: -5804648276753393480
+      rain_overlay_tile_heavy_88: -3570226145216267
+      rain_overlay_tile_heavy_89: -517393586248440433
+      rain_overlay_tile_heavy_9: -3413242663670582971
+      rain_overlay_tile_heavy_90: 7093675773921391519
+      rain_overlay_tile_heavy_91: -3127555778022368331
+      rain_overlay_tile_heavy_92: -9092530217661734304
+      rain_overlay_tile_heavy_93: 7294263071111776543
+      rain_overlay_tile_heavy_94: 6316682059194900896
+      rain_overlay_tile_heavy_95: -5384843882788165688
+      rain_overlay_tile_heavy_96: 2593529514385655140
+      rain_overlay_tile_heavy_97: -8975031008089715777
+      rain_overlay_tile_heavy_98: -8886792826666227040
+      rain_overlay_tile_heavy_99: 3884820356025879154
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

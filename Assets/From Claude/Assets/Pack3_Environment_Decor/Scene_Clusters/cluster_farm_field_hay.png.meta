@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 4401ef9ad4ea2d844bebf60ed6f77055
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2034809625782477804
+    second: cluster_farm_field_hay_0
+  - first:
+      213: -2426532435552008202
+    second: cluster_farm_field_hay_1
+  - first:
+      213: 799135959324733066
+    second: cluster_farm_field_hay_2
+  - first:
+      213: -374914578260846969
+    second: cluster_farm_field_hay_3
+  - first:
+      213: -1344911138374042953
+    second: cluster_farm_field_hay_4
+  - first:
+      213: -6264757078252353984
+    second: cluster_farm_field_hay_5
+  - first:
+      213: -6491704630253455351
+    second: cluster_farm_field_hay_6
+  - first:
+      213: 4427371584948410581
+    second: cluster_farm_field_hay_7
+  - first:
+      213: 7616324714565101396
+    second: cluster_farm_field_hay_8
+  - first:
+      213: 5198263656352342105
+    second: cluster_farm_field_hay_9
+  - first:
+      213: 4506271803428128529
+    second: cluster_farm_field_hay_10
+  - first:
+      213: -4837853855017593877
+    second: cluster_farm_field_hay_11
+  - first:
+      213: -8296655575140184880
+    second: cluster_farm_field_hay_12
+  - first:
+      213: -3064640403772370772
+    second: cluster_farm_field_hay_13
+  - first:
+      213: -1197667011011182847
+    second: cluster_farm_field_hay_14
+  - first:
+      213: 7190013149907044545
+    second: cluster_farm_field_hay_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 136
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce36f42e2981d3c10800000000000000
+      internalID: 2034809625782477804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_1
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 380
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f785fe2b99335ed0800000000000000
+      internalID: -2426532435552008202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 392
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eaac6cbe9171b00800000000000000
+      internalID: 799135959324733066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_3
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 407
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78695ad6d290ccaf0800000000000000
+      internalID: -374914578260846969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_4
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 129
+        width: 189
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7babfbef17ae55de0800000000000000
+      internalID: -1344911138374042953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_5
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 254
+        width: 109
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04687a221ac1f09a0800000000000000
+      internalID: -6264757078252353984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_6
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 233
+        width: 136
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908fbf68805d8e5a0800000000000000
+      internalID: -6491704630253455351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_7
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 300
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d81281dffe217d30800000000000000
+      internalID: 4427371584948410581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_8
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 131
+        width: 115
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4576ea199fe92b960800000000000000
+      internalID: 7616324714565101396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_9
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 124
+        width: 84
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95064bdf041f32840800000000000000
+      internalID: 5198263656352342105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_10
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 107
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11741b8745e798e30800000000000000
+      internalID: 4506271803428128529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_11
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 7
+        width: 87
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31c680d8d7cdcb0800000000000000
+      internalID: -4837853855017593877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_12
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 46
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc410446bb5cdc80800000000000000
+      internalID: -8296655575140184880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_13
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 30
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca096d83ac53875d0800000000000000
+      internalID: -3064640403772370772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_14
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f7971f238016fe0800000000000000
+      internalID: -1197667011011182847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_farm_field_hay_15
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 0
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8c8929dde08c360800000000000000
+      internalID: 7190013149907044545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_farm_field_hay_0: 2034809625782477804
+      cluster_farm_field_hay_1: -2426532435552008202
+      cluster_farm_field_hay_10: 4506271803428128529
+      cluster_farm_field_hay_11: -4837853855017593877
+      cluster_farm_field_hay_12: -8296655575140184880
+      cluster_farm_field_hay_13: -3064640403772370772
+      cluster_farm_field_hay_14: -1197667011011182847
+      cluster_farm_field_hay_15: 7190013149907044545
+      cluster_farm_field_hay_2: 799135959324733066
+      cluster_farm_field_hay_3: -374914578260846969
+      cluster_farm_field_hay_4: -1344911138374042953
+      cluster_farm_field_hay_5: -6264757078252353984
+      cluster_farm_field_hay_6: -6491704630253455351
+      cluster_farm_field_hay_7: 4427371584948410581
+      cluster_farm_field_hay_8: 7616324714565101396
+      cluster_farm_field_hay_9: 5198263656352342105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

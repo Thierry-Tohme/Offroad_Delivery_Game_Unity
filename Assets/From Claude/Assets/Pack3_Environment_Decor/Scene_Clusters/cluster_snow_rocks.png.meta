@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 0cab28e4730d0074f9c694765b98981f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8657046342541202215
+    second: cluster_snow_rocks_0
+  - first:
+      213: -8835322642433590239
+    second: cluster_snow_rocks_1
+  - first:
+      213: 8791014985148273991
+    second: cluster_snow_rocks_2
+  - first:
+      213: -3038026018735379360
+    second: cluster_snow_rocks_3
+  - first:
+      213: -7104319038820242330
+    second: cluster_snow_rocks_4
+  - first:
+      213: 1912374966240211890
+    second: cluster_snow_rocks_5
+  - first:
+      213: -7984264954684959061
+    second: cluster_snow_rocks_6
+  - first:
+      213: -575245664819897362
+    second: cluster_snow_rocks_7
+  - first:
+      213: 7934717184931704699
+    second: cluster_snow_rocks_8
+  - first:
+      213: -1953740305913692759
+    second: cluster_snow_rocks_9
+  - first:
+      213: -4748501050865697961
+    second: cluster_snow_rocks_10
+  - first:
+      213: 3716246473104249024
+    second: cluster_snow_rocks_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_snow_rocks_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 202
+        width: 246
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723534318c1042870800000000000000
+      internalID: 8657046342541202215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_1
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 412
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cb7c54ed0a26580800000000000000
+      internalID: -8835322642433590239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 345
+        width: 160
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74516ec5d85fff970800000000000000
+      internalID: 8791014985148273991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_3
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 348
+        width: 116
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c22ee9e63c6d5d0800000000000000
+      internalID: -3038026018735379360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_4
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 335
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c23187973686d90800000000000000
+      internalID: -7104319038820242330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_5
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 178
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3f81c46ee1a8a10800000000000000
+      internalID: 1912374966240211890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_6
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 257
+        width: 116
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6176f7351323190800000000000000
+      internalID: -7984264954684959061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 265
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb93d99d115408f0800000000000000
+      internalID: -575245664819897362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_8
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 185
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7faa016d37cd1e60800000000000000
+      internalID: 7934717184931704699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_9
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 125
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adb6aa0b8be2e4e0800000000000000
+      internalID: -1953740305913692759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 29
+        width: 153
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bb49fe37fe91eb0800000000000000
+      internalID: -4748501050865697961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_snow_rocks_11
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 0
+        width: 252
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c05d2f4a72c29330800000000000000
+      internalID: 3716246473104249024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_snow_rocks_0: 8657046342541202215
+      cluster_snow_rocks_1: -8835322642433590239
+      cluster_snow_rocks_10: -4748501050865697961
+      cluster_snow_rocks_11: 3716246473104249024
+      cluster_snow_rocks_2: 8791014985148273991
+      cluster_snow_rocks_3: -3038026018735379360
+      cluster_snow_rocks_4: -7104319038820242330
+      cluster_snow_rocks_5: 1912374966240211890
+      cluster_snow_rocks_6: -7984264954684959061
+      cluster_snow_rocks_7: -575245664819897362
+      cluster_snow_rocks_8: 7934717184931704699
+      cluster_snow_rocks_9: -1953740305913692759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

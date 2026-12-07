@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 64ffae89bfbf425458ac8de95163956f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8196754741227985118
+    second: cluster_roadside_accident_0
+  - first:
+      213: 6492048520667405488
+    second: cluster_roadside_accident_1
+  - first:
+      213: -8998588529776426713
+    second: cluster_roadside_accident_2
+  - first:
+      213: -7177889772906409452
+    second: cluster_roadside_accident_3
+  - first:
+      213: -2348933758387975191
+    second: cluster_roadside_accident_4
+  - first:
+      213: -2213675441819619237
+    second: cluster_roadside_accident_5
+  - first:
+      213: -7875566700268134462
+    second: cluster_roadside_accident_6
+  - first:
+      213: 7078376901633573922
+    second: cluster_roadside_accident_7
+  - first:
+      213: 4681111711344187349
+    second: cluster_roadside_accident_8
+  - first:
+      213: -6892921661188390149
+    second: cluster_roadside_accident_9
+  - first:
+      213: 5291673310504689924
+    second: cluster_roadside_accident_10
+  - first:
+      213: -7499423193699681395
+    second: cluster_roadside_accident_11
+  - first:
+      213: -1614741006824679259
+    second: cluster_roadside_accident_12
+  - first:
+      213: -3852199328260258944
+    second: cluster_roadside_accident_13
+  - first:
+      213: -1984735256783615435
+    second: cluster_roadside_accident_14
+  - first:
+      213: 5046277591065318233
+    second: cluster_roadside_accident_15
+  - first:
+      213: -7478932329640711930
+    second: cluster_roadside_accident_16
+  - first:
+      213: -5769603920325753922
+    second: cluster_roadside_accident_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_roadside_accident_0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 445
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed894e54209b0c170800000000000000
+      internalID: 8196754741227985118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 421
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc1bf2bbb3681a50800000000000000
+      internalID: 6492048520667405488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_2
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 417
+        width: 109
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72185c2a8679e1380800000000000000
+      internalID: -8998588529776426713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 375
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41211091843036c90800000000000000
+      internalID: -7177889772906409452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_4
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 395
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb8c522139e66fd0800000000000000
+      internalID: -2348933758387975191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 375
+        width: 110
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50f55a0ae17741e0800000000000000
+      internalID: -2213675441819619237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 159
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf5f9900dd54b290800000000000000
+      internalID: -7875566700268134462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_7
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 91
+        width: 338
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22403380a427b3260800000000000000
+      internalID: 7078376901633573922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_8
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 299
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d75794cc46a6f040800000000000000
+      internalID: 4681111711344187349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_9
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 274
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf24548f44c6750a0800000000000000
+      internalID: -6892921661188390149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_10
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 190
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4012c04e6dccf6940800000000000000
+      internalID: 5291673310504689924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_11
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 188
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b7437c652bce790800000000000000
+      internalID: -7499423193699681395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 40
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a855fb0c994799e0800000000000000
+      internalID: -1614741006824679259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 40
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0838c0bee1d3a8ac0800000000000000
+      internalID: -3852199328260258944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_14
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 66
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a083eaccdc474e0800000000000000
+      internalID: -1984735256783615435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_15
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 41
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95356759bbaf70640800000000000000
+      internalID: 5046277591065318233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_16
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 46
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609a498dbae753890800000000000000
+      internalID: -7478932329640711930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_roadside_accident_17
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 21
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3484a9dcf3eefa0800000000000000
+      internalID: -5769603920325753922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_roadside_accident_0: 8196754741227985118
+      cluster_roadside_accident_1: 6492048520667405488
+      cluster_roadside_accident_10: 5291673310504689924
+      cluster_roadside_accident_11: -7499423193699681395
+      cluster_roadside_accident_12: -1614741006824679259
+      cluster_roadside_accident_13: -3852199328260258944
+      cluster_roadside_accident_14: -1984735256783615435
+      cluster_roadside_accident_15: 5046277591065318233
+      cluster_roadside_accident_16: -7478932329640711930
+      cluster_roadside_accident_17: -5769603920325753922
+      cluster_roadside_accident_2: -8998588529776426713
+      cluster_roadside_accident_3: -7177889772906409452
+      cluster_roadside_accident_4: -2348933758387975191
+      cluster_roadside_accident_5: -2213675441819619237
+      cluster_roadside_accident_6: -7875566700268134462
+      cluster_roadside_accident_7: 7078376901633573922
+      cluster_roadside_accident_8: 4681111711344187349
+      cluster_roadside_accident_9: -6892921661188390149
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

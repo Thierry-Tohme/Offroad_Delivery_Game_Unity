@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 7ef3a561b9305894cb2fe0443918d6d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4096371369951424360
+    second: cluster_wind_farm_0
+  - first:
+      213: -2373122742628307496
+    second: cluster_wind_farm_1
+  - first:
+      213: 3802889331597754102
+    second: cluster_wind_farm_2
+  - first:
+      213: 446704635524519088
+    second: cluster_wind_farm_3
+  - first:
+      213: 1750563551053823411
+    second: cluster_wind_farm_4
+  - first:
+      213: -7487667179315442573
+    second: cluster_wind_farm_5
+  - first:
+      213: 336172230013708681
+    second: cluster_wind_farm_6
+  - first:
+      213: 757311402926963729
+    second: cluster_wind_farm_7
+  - first:
+      213: -2832783795382822548
+    second: cluster_wind_farm_8
+  - first:
+      213: -4667020508647060677
+    second: cluster_wind_farm_9
+  - first:
+      213: 8804851658536957473
+    second: cluster_wind_farm_10
+  - first:
+      213: 4269137301568939577
+    second: cluster_wind_farm_11
+  - first:
+      213: 8815405860060666159
+    second: cluster_wind_farm_12
+  - first:
+      213: 3735721461025020628
+    second: cluster_wind_farm_13
+  - first:
+      213: 4663556799729536151
+    second: cluster_wind_farm_14
+  - first:
+      213: -5164935434689259055
+    second: cluster_wind_farm_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_wind_farm_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 541
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fe806be0c39d830800000000000000
+      internalID: 4096371369951424360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 529
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd2d3d5079f01fd0800000000000000
+      internalID: -2373122742628307496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_2
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 568
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6feb102d2b396c430800000000000000
+      internalID: 3802889331597754102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 406
+        width: 273
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b495ffcf73033600800000000000000
+      internalID: 446704635524519088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 381
+        width: 238
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd3f4956404b4810800000000000000
+      internalID: 1750563551053823411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 212
+        width: 496
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c4d8c2f56761890800000000000000
+      internalID: -7487667179315442573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_6
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 277
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9896151bcd25aa400800000000000000
+      internalID: 336172230013708681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_7
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 329
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c70d365b2828a00800000000000000
+      internalID: 757311402926963729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 81
+        width: 197
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6959b6952eefa8d0800000000000000
+      internalID: -2832783795382822548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 22
+        width: 239
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b01a603996b3fb0800000000000000
+      internalID: -4667020508647060677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_10
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 234
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126ba1feeed113a70800000000000000
+      internalID: 8804851658536957473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_11
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 49
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936e265c1c50f3b30800000000000000
+      internalID: 4269137301568939577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 28
+        width: 110
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2910d77cec965a70800000000000000
+      internalID: 8815405860060666159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 49
+        width: 215
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da133840e2f7d330800000000000000
+      internalID: 3735721461025020628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 64
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c8cb5633848b040800000000000000
+      internalID: 4663556799729536151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_wind_farm_15
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 0
+        width: 110
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9d48f46967258b0800000000000000
+      internalID: -5164935434689259055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_wind_farm_0: 4096371369951424360
+      cluster_wind_farm_1: -2373122742628307496
+      cluster_wind_farm_10: 8804851658536957473
+      cluster_wind_farm_11: 4269137301568939577
+      cluster_wind_farm_12: 8815405860060666159
+      cluster_wind_farm_13: 3735721461025020628
+      cluster_wind_farm_14: 4663556799729536151
+      cluster_wind_farm_15: -5164935434689259055
+      cluster_wind_farm_2: 3802889331597754102
+      cluster_wind_farm_3: 446704635524519088
+      cluster_wind_farm_4: 1750563551053823411
+      cluster_wind_farm_5: -7487667179315442573
+      cluster_wind_farm_6: 336172230013708681
+      cluster_wind_farm_7: 757311402926963729
+      cluster_wind_farm_8: -2832783795382822548
+      cluster_wind_farm_9: -4667020508647060677
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

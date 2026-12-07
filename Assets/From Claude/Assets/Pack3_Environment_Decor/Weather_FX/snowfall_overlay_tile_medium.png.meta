@@ -1,0 +1,2691 @@
+fileFormatVersion: 2
+guid: edaf30db732f5034f83ee52705f227d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8043272165473700166
+    second: snowfall_overlay_tile_medium_0
+  - first:
+      213: -1973102156346333308
+    second: snowfall_overlay_tile_medium_1
+  - first:
+      213: -7772430109517909159
+    second: snowfall_overlay_tile_medium_2
+  - first:
+      213: 5859152064993538847
+    second: snowfall_overlay_tile_medium_3
+  - first:
+      213: 1446077740437028582
+    second: snowfall_overlay_tile_medium_4
+  - first:
+      213: 4070352966356474677
+    second: snowfall_overlay_tile_medium_5
+  - first:
+      213: -2893065448155912008
+    second: snowfall_overlay_tile_medium_6
+  - first:
+      213: -7523060896605801837
+    second: snowfall_overlay_tile_medium_7
+  - first:
+      213: 6364495199400420134
+    second: snowfall_overlay_tile_medium_8
+  - first:
+      213: -6720591326671005565
+    second: snowfall_overlay_tile_medium_9
+  - first:
+      213: 3482574503072959600
+    second: snowfall_overlay_tile_medium_10
+  - first:
+      213: -3995206923304022675
+    second: snowfall_overlay_tile_medium_11
+  - first:
+      213: -2960639480766651245
+    second: snowfall_overlay_tile_medium_12
+  - first:
+      213: -5442338530416178850
+    second: snowfall_overlay_tile_medium_13
+  - first:
+      213: -7002571392748310090
+    second: snowfall_overlay_tile_medium_14
+  - first:
+      213: 4571722468768710921
+    second: snowfall_overlay_tile_medium_15
+  - first:
+      213: -1806837153951181210
+    second: snowfall_overlay_tile_medium_16
+  - first:
+      213: -259833359903805144
+    second: snowfall_overlay_tile_medium_17
+  - first:
+      213: -7702397919003135325
+    second: snowfall_overlay_tile_medium_18
+  - first:
+      213: 6597141580513200965
+    second: snowfall_overlay_tile_medium_19
+  - first:
+      213: -3959842570450580859
+    second: snowfall_overlay_tile_medium_20
+  - first:
+      213: -8051826568795253097
+    second: snowfall_overlay_tile_medium_21
+  - first:
+      213: -5192675596278794544
+    second: snowfall_overlay_tile_medium_22
+  - first:
+      213: -4826155775036943002
+    second: snowfall_overlay_tile_medium_23
+  - first:
+      213: -1963017224310813264
+    second: snowfall_overlay_tile_medium_24
+  - first:
+      213: -1300208171376765059
+    second: snowfall_overlay_tile_medium_25
+  - first:
+      213: 7747810723334385492
+    second: snowfall_overlay_tile_medium_26
+  - first:
+      213: -8765438219374793278
+    second: snowfall_overlay_tile_medium_27
+  - first:
+      213: 2578442717235559590
+    second: snowfall_overlay_tile_medium_28
+  - first:
+      213: -4192615936464891583
+    second: snowfall_overlay_tile_medium_29
+  - first:
+      213: 8950219511591325589
+    second: snowfall_overlay_tile_medium_30
+  - first:
+      213: -1518944374483426150
+    second: snowfall_overlay_tile_medium_31
+  - first:
+      213: -2603718407775412666
+    second: snowfall_overlay_tile_medium_32
+  - first:
+      213: 7161000824765363155
+    second: snowfall_overlay_tile_medium_33
+  - first:
+      213: -3620172432616605471
+    second: snowfall_overlay_tile_medium_34
+  - first:
+      213: -6280258723286806657
+    second: snowfall_overlay_tile_medium_35
+  - first:
+      213: -8026758043274528101
+    second: snowfall_overlay_tile_medium_36
+  - first:
+      213: 5854521917287557267
+    second: snowfall_overlay_tile_medium_37
+  - first:
+      213: -4763492906005833690
+    second: snowfall_overlay_tile_medium_38
+  - first:
+      213: 7375496423370067778
+    second: snowfall_overlay_tile_medium_39
+  - first:
+      213: 7982537419139086970
+    second: snowfall_overlay_tile_medium_40
+  - first:
+      213: -52133035206447728
+    second: snowfall_overlay_tile_medium_41
+  - first:
+      213: -6680229790869661434
+    second: snowfall_overlay_tile_medium_42
+  - first:
+      213: -5549705688398402904
+    second: snowfall_overlay_tile_medium_43
+  - first:
+      213: 7645876636495822787
+    second: snowfall_overlay_tile_medium_44
+  - first:
+      213: 6239211290136609820
+    second: snowfall_overlay_tile_medium_45
+  - first:
+      213: 5287204622982264100
+    second: snowfall_overlay_tile_medium_46
+  - first:
+      213: -6091013031783145507
+    second: snowfall_overlay_tile_medium_47
+  - first:
+      213: -566435194501255288
+    second: snowfall_overlay_tile_medium_48
+  - first:
+      213: 4158927318871211092
+    second: snowfall_overlay_tile_medium_49
+  - first:
+      213: -766276189478805983
+    second: snowfall_overlay_tile_medium_50
+  - first:
+      213: -7020760609649702877
+    second: snowfall_overlay_tile_medium_51
+  - first:
+      213: -6333791559368629668
+    second: snowfall_overlay_tile_medium_52
+  - first:
+      213: -4400400111967898414
+    second: snowfall_overlay_tile_medium_53
+  - first:
+      213: 4604855248908997296
+    second: snowfall_overlay_tile_medium_54
+  - first:
+      213: 8858689763562160870
+    second: snowfall_overlay_tile_medium_55
+  - first:
+      213: 4582656273876812804
+    second: snowfall_overlay_tile_medium_56
+  - first:
+      213: -3012273203811918577
+    second: snowfall_overlay_tile_medium_57
+  - first:
+      213: -2302223163967022777
+    second: snowfall_overlay_tile_medium_58
+  - first:
+      213: 3052585127260800399
+    second: snowfall_overlay_tile_medium_59
+  - first:
+      213: 5693145953546722049
+    second: snowfall_overlay_tile_medium_60
+  - first:
+      213: -6917825014561298173
+    second: snowfall_overlay_tile_medium_61
+  - first:
+      213: -6146211232492488929
+    second: snowfall_overlay_tile_medium_62
+  - first:
+      213: 7846241247928096449
+    second: snowfall_overlay_tile_medium_63
+  - first:
+      213: -7507099113932073549
+    second: snowfall_overlay_tile_medium_64
+  - first:
+      213: -1948739851202218624
+    second: snowfall_overlay_tile_medium_65
+  - first:
+      213: -6030255470253863636
+    second: snowfall_overlay_tile_medium_66
+  - first:
+      213: 9055023151289905985
+    second: snowfall_overlay_tile_medium_67
+  - first:
+      213: -8878194714037205424
+    second: snowfall_overlay_tile_medium_68
+  - first:
+      213: -8560854706362919494
+    second: snowfall_overlay_tile_medium_69
+  - first:
+      213: 2881766150369735057
+    second: snowfall_overlay_tile_medium_70
+  - first:
+      213: 2859224093965404740
+    second: snowfall_overlay_tile_medium_71
+  - first:
+      213: -5933305904719186669
+    second: snowfall_overlay_tile_medium_72
+  - first:
+      213: 6657437561342711137
+    second: snowfall_overlay_tile_medium_73
+  - first:
+      213: 3748586184382258318
+    second: snowfall_overlay_tile_medium_74
+  - first:
+      213: -4289679259823512606
+    second: snowfall_overlay_tile_medium_75
+  - first:
+      213: 5844433999193048446
+    second: snowfall_overlay_tile_medium_76
+  - first:
+      213: -8028664353038351331
+    second: snowfall_overlay_tile_medium_77
+  - first:
+      213: 298842646213650762
+    second: snowfall_overlay_tile_medium_78
+  - first:
+      213: 4744850228795093641
+    second: snowfall_overlay_tile_medium_79
+  - first:
+      213: 8973568945744185392
+    second: snowfall_overlay_tile_medium_80
+  - first:
+      213: -7120945465439087435
+    second: snowfall_overlay_tile_medium_81
+  - first:
+      213: -4465771503829711806
+    second: snowfall_overlay_tile_medium_82
+  - first:
+      213: 6729491817563647332
+    second: snowfall_overlay_tile_medium_83
+  - first:
+      213: 5815570760936308014
+    second: snowfall_overlay_tile_medium_84
+  - first:
+      213: -6828821542249479182
+    second: snowfall_overlay_tile_medium_85
+  - first:
+      213: 6972540636196171767
+    second: snowfall_overlay_tile_medium_86
+  - first:
+      213: 1425747800029702795
+    second: snowfall_overlay_tile_medium_87
+  - first:
+      213: -1458266587464067184
+    second: snowfall_overlay_tile_medium_88
+  - first:
+      213: -5715517011304454960
+    second: snowfall_overlay_tile_medium_89
+  - first:
+      213: 2346736140673053111
+    second: snowfall_overlay_tile_medium_90
+  - first:
+      213: 7291053115571340472
+    second: snowfall_overlay_tile_medium_91
+  - first:
+      213: 9171449525562015654
+    second: snowfall_overlay_tile_medium_92
+  - first:
+      213: -6655356476231038340
+    second: snowfall_overlay_tile_medium_93
+  - first:
+      213: 6307633224284982111
+    second: snowfall_overlay_tile_medium_94
+  - first:
+      213: -4641867053182598800
+    second: snowfall_overlay_tile_medium_95
+  - first:
+      213: -209647655616537440
+    second: snowfall_overlay_tile_medium_96
+  - first:
+      213: 4390215596349901178
+    second: snowfall_overlay_tile_medium_97
+  - first:
+      213: 4456316542446369918
+    second: snowfall_overlay_tile_medium_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 33
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649c8de5b617f9f60800000000000000
+      internalID: 8043272165473700166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 241
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4876b61fa022e94e0800000000000000
+      internalID: -1973102156346333308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 249
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95372a8def7c22490800000000000000
+      internalID: -7772430109517909159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_3
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 248
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13bfee82c3ef4150800000000000000
+      internalID: 5859152064993538847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 241
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee39541b00811410800000000000000
+      internalID: 1446077740437028582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 238
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b922e057ccc7830800000000000000
+      internalID: 4070352966356474677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_6
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 240
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8e5b29d44c9d7d0800000000000000
+      internalID: -2893065448155912008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_7
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 228
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392fd2239f7b89790800000000000000
+      internalID: -7523060896605801837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_8
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 234
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e0fec9aa335850800000000000000
+      internalID: 6364495199400420134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_9
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 231
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388143dabc9abb2a0800000000000000
+      internalID: -6720591326671005565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_10
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 232
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c0f7f1f07945030800000000000000
+      internalID: 3482574503072959600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_11
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 225
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d4844887c2e88c0800000000000000
+      internalID: -3995206923304022675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 203
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39428e01412b9e6d0800000000000000
+      internalID: -2960639480766651245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_13
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 209
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e594f1bf0fde874b0800000000000000
+      internalID: -5442338530416178850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 214
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1bce46b6ed1de90800000000000000
+      internalID: -7002571392748310090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 208
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90181a20d55027f30800000000000000
+      internalID: 4571722468768710921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_16
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 211
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66613c77e23dce6e0800000000000000
+      internalID: -1806837153951181210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_17
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 208
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82133229fe2e46cf0800000000000000
+      internalID: -259833359903805144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_18
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 204
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23c17d6e59b1590800000000000000
+      internalID: -7702397919003135325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_19
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 202
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bc2777051cd8b50800000000000000
+      internalID: 6597141580513200965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_20
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 197
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ac2dd8920db09c0800000000000000
+      internalID: -3959842570450580859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_21
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 186
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79618e5656a224090800000000000000
+      internalID: -8051826568795253097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_22
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 200
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d676f1ae09efe7b0800000000000000
+      internalID: -5192675596278794544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_23
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 177
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665193684ec060db0800000000000000
+      internalID: -4826155775036943002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 183
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd0bf82c36f1c4e0800000000000000
+      internalID: -1963017224310813264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 179
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7717039e8bb4fde0800000000000000
+      internalID: -1300208171376765059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 188
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fee4f9dc0c58b60800000000000000
+      internalID: 7747810723334385492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_27
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 177
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd68897168ea5680800000000000000
+      internalID: -8765438219374793278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_28
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 171
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acb48a7df778c320800000000000000
+      internalID: 2578442717235559590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 174
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1415e5be406d0d5c0800000000000000
+      internalID: -4192615936464891583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_30
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 177
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fcb2ab931953c70800000000000000
+      internalID: 8950219511591325589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_31
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94665d9320abeae0800000000000000
+      internalID: -1518944374483426150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_32
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e966937ebbddbd0800000000000000
+      internalID: -2603718407775412666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_33
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 167
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d33b6c3f4cf06360800000000000000
+      internalID: 7161000824765363155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_34
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 163
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8b9306a5092cdc0800000000000000
+      internalID: -3620172432616605471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_35
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 136
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f01f427f908d8a0800000000000000
+      internalID: -6280258723286806657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_36
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 147
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9abc94561a3b9090800000000000000
+      internalID: -8026758043274528101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_37
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 156
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398e9a94aa07f3150800000000000000
+      internalID: 5854521917287557267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_38
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 150
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628dd67a07ca4edb0800000000000000
+      internalID: -4763492906005833690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_39
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 155
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f03258be60b5660800000000000000
+      internalID: 7375496423370067778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_40
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a7c0a4d7ba7ce60800000000000000
+      internalID: 7982537419139086970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 146
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09de47bd749c64ff0800000000000000
+      internalID: -52133035206447728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_42
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6095b39066e0b43a0800000000000000
+      internalID: -6680229790869661434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_43
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 140
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa6c0b741c7bf2b0800000000000000
+      internalID: -5549705688398402904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfbac29a4c9b1a60800000000000000
+      internalID: 7645876636495822787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_45
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 124
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1403339c91269650800000000000000
+      internalID: 6239211290136609820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_46
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 135
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42539af779cef5940800000000000000
+      internalID: 5287204622982264100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_47
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 123
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf5a4e4bef587ba0800000000000000
+      internalID: -6091013031783145507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_48
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f2973113e9328f0800000000000000
+      internalID: -566435194501255288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_49
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 127
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c7cff8c5a77b930800000000000000
+      internalID: 4158927318871211092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_50
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e96469dd3ad55f0800000000000000
+      internalID: -766276189478805983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_51
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 103
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32846c05c6f319e90800000000000000
+      internalID: -7020760609649702877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_52
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 117
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c522776722ad918a0800000000000000
+      internalID: -6333791559368629668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_53
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 97
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d470989963aee2c0800000000000000
+      internalID: -4400400111967898414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_54
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 106
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25059837bb7ef30800000000000000
+      internalID: 4604855248908997296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_55
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 105
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e20384976360fa70800000000000000
+      internalID: 8858689763562160870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_56
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 100
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4048424e99dd89f30800000000000000
+      internalID: 4582656273876812804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_57
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 102
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ddc581b714236d0800000000000000
+      internalID: -3012273203811918577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_58
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749d116ea3cdc00e0800000000000000
+      internalID: -2302223163967022777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_59
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 96
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85450dfff5fc5a20800000000000000
+      internalID: 3052585127260800399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_60
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 90
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bda97c41e120f40800000000000000
+      internalID: 5693145953546722049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_61
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30923cc2dc2feff90800000000000000
+      internalID: -6917825014561298173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_62
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 86
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17f4c4b27544baa0800000000000000
+      internalID: -6146211232492488929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_63
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 83
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c695c408d273ec60800000000000000
+      internalID: 7846241247928096449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_64
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 80
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5dd64512d61d790800000000000000
+      internalID: -7507099113932073549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_65
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 80
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085b1712e6fa4f4e0800000000000000
+      internalID: -1948739851202218624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_66
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 74
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d89a6799a305ca0800000000000000
+      internalID: -6030255470253863636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_67
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143b29d9497e9ad70800000000000000
+      internalID: 9055023151289905985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_68
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 67
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056cf0f32f05ac480800000000000000
+      internalID: -8878194714037205424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_69
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 76
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5d18d700cb13980800000000000000
+      internalID: -8560854706362919494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_70
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 75
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1917886ab071ef720800000000000000
+      internalID: 2881766150369735057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_71
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44acb062a210ea720800000000000000
+      internalID: 2859224093965404740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_72
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3153c7537b9a8ada0800000000000000
+      internalID: -5933305904719186669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_73
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 58
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165dc2e7038f36c50800000000000000
+      internalID: 6657437561342711137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_74
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 49
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c9a0a1647a50430800000000000000
+      internalID: 3748586184382258318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_75
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 45
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3ebddd07ff774c0800000000000000
+      internalID: -4289679259823512606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_76
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 42
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e750e13d1c99b1150800000000000000
+      internalID: 5844433999193048446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_77
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 34
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14ce400f44749090800000000000000
+      internalID: -8028664353038351331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_78
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 39
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a496d4badc3b52400800000000000000
+      internalID: 298842646213650762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_79
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98233cfc42819d140800000000000000
+      internalID: 4744850228795093641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_80
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 40
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0380f828965888c70800000000000000
+      internalID: 8973568945744185392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_81
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4139bd3d15d2d90800000000000000
+      internalID: -7120945465439087435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_82
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2440b2a5a746602c0800000000000000
+      internalID: -4465771503829711806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_83
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d67c85725f36d50800000000000000
+      internalID: 6729491817563647332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_84
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 24
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2db1cb7bce05b050800000000000000
+      internalID: 5815570760936308014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_85
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 24
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f34fabecf62b31a0800000000000000
+      internalID: -6828821542249479182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_86
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 24
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffe27a34c073c060800000000000000
+      internalID: 6972540636196171767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_87
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8aa018f11649c310800000000000000
+      internalID: 1425747800029702795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_88
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0971262d34233cbe0800000000000000
+      internalID: -1458266587464067184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_89
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4ee717f876ea0b0800000000000000
+      internalID: -5715517011304454960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_90
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1736e1618419020800000000000000
+      internalID: 2346736140673053111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_91
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 13
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b48220dd260f2560800000000000000
+      internalID: 7291053115571340472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_92
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af7c8640c8874f70800000000000000
+      internalID: 9171449525562015654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_93
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a47a4eb8c63a3a0800000000000000
+      internalID: -6655356476231038340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_94
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b45fa8ff6398750800000000000000
+      internalID: 6307633224284982111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_95
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07146704286c49fb0800000000000000
+      internalID: -4641867053182598800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_96
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac9bf6619e271df0800000000000000
+      internalID: -209647655616537440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_97
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 10
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79c0d313dd2dec30800000000000000
+      internalID: 4390215596349901178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowfall_overlay_tile_medium_98
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c7637e84408dd30800000000000000
+      internalID: 4456316542446369918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      snowfall_overlay_tile_medium_0: 8043272165473700166
+      snowfall_overlay_tile_medium_1: -1973102156346333308
+      snowfall_overlay_tile_medium_10: 3482574503072959600
+      snowfall_overlay_tile_medium_11: -3995206923304022675
+      snowfall_overlay_tile_medium_12: -2960639480766651245
+      snowfall_overlay_tile_medium_13: -5442338530416178850
+      snowfall_overlay_tile_medium_14: -7002571392748310090
+      snowfall_overlay_tile_medium_15: 4571722468768710921
+      snowfall_overlay_tile_medium_16: -1806837153951181210
+      snowfall_overlay_tile_medium_17: -259833359903805144
+      snowfall_overlay_tile_medium_18: -7702397919003135325
+      snowfall_overlay_tile_medium_19: 6597141580513200965
+      snowfall_overlay_tile_medium_2: -7772430109517909159
+      snowfall_overlay_tile_medium_20: -3959842570450580859
+      snowfall_overlay_tile_medium_21: -8051826568795253097
+      snowfall_overlay_tile_medium_22: -5192675596278794544
+      snowfall_overlay_tile_medium_23: -4826155775036943002
+      snowfall_overlay_tile_medium_24: -1963017224310813264
+      snowfall_overlay_tile_medium_25: -1300208171376765059
+      snowfall_overlay_tile_medium_26: 7747810723334385492
+      snowfall_overlay_tile_medium_27: -8765438219374793278
+      snowfall_overlay_tile_medium_28: 2578442717235559590
+      snowfall_overlay_tile_medium_29: -4192615936464891583
+      snowfall_overlay_tile_medium_3: 5859152064993538847
+      snowfall_overlay_tile_medium_30: 8950219511591325589
+      snowfall_overlay_tile_medium_31: -1518944374483426150
+      snowfall_overlay_tile_medium_32: -2603718407775412666
+      snowfall_overlay_tile_medium_33: 7161000824765363155
+      snowfall_overlay_tile_medium_34: -3620172432616605471
+      snowfall_overlay_tile_medium_35: -6280258723286806657
+      snowfall_overlay_tile_medium_36: -8026758043274528101
+      snowfall_overlay_tile_medium_37: 5854521917287557267
+      snowfall_overlay_tile_medium_38: -4763492906005833690
+      snowfall_overlay_tile_medium_39: 7375496423370067778
+      snowfall_overlay_tile_medium_4: 1446077740437028582
+      snowfall_overlay_tile_medium_40: 7982537419139086970
+      snowfall_overlay_tile_medium_41: -52133035206447728
+      snowfall_overlay_tile_medium_42: -6680229790869661434
+      snowfall_overlay_tile_medium_43: -5549705688398402904
+      snowfall_overlay_tile_medium_44: 7645876636495822787
+      snowfall_overlay_tile_medium_45: 6239211290136609820
+      snowfall_overlay_tile_medium_46: 5287204622982264100
+      snowfall_overlay_tile_medium_47: -6091013031783145507
+      snowfall_overlay_tile_medium_48: -566435194501255288
+      snowfall_overlay_tile_medium_49: 4158927318871211092
+      snowfall_overlay_tile_medium_5: 4070352966356474677
+      snowfall_overlay_tile_medium_50: -766276189478805983
+      snowfall_overlay_tile_medium_51: -7020760609649702877
+      snowfall_overlay_tile_medium_52: -6333791559368629668
+      snowfall_overlay_tile_medium_53: -4400400111967898414
+      snowfall_overlay_tile_medium_54: 4604855248908997296
+      snowfall_overlay_tile_medium_55: 8858689763562160870
+      snowfall_overlay_tile_medium_56: 4582656273876812804
+      snowfall_overlay_tile_medium_57: -3012273203811918577
+      snowfall_overlay_tile_medium_58: -2302223163967022777
+      snowfall_overlay_tile_medium_59: 3052585127260800399
+      snowfall_overlay_tile_medium_6: -2893065448155912008
+      snowfall_overlay_tile_medium_60: 5693145953546722049
+      snowfall_overlay_tile_medium_61: -6917825014561298173
+      snowfall_overlay_tile_medium_62: -6146211232492488929
+      snowfall_overlay_tile_medium_63: 7846241247928096449
+      snowfall_overlay_tile_medium_64: -7507099113932073549
+      snowfall_overlay_tile_medium_65: -1948739851202218624
+      snowfall_overlay_tile_medium_66: -6030255470253863636
+      snowfall_overlay_tile_medium_67: 9055023151289905985
+      snowfall_overlay_tile_medium_68: -8878194714037205424
+      snowfall_overlay_tile_medium_69: -8560854706362919494
+      snowfall_overlay_tile_medium_7: -7523060896605801837
+      snowfall_overlay_tile_medium_70: 2881766150369735057
+      snowfall_overlay_tile_medium_71: 2859224093965404740
+      snowfall_overlay_tile_medium_72: -5933305904719186669
+      snowfall_overlay_tile_medium_73: 6657437561342711137
+      snowfall_overlay_tile_medium_74: 3748586184382258318
+      snowfall_overlay_tile_medium_75: -4289679259823512606
+      snowfall_overlay_tile_medium_76: 5844433999193048446
+      snowfall_overlay_tile_medium_77: -8028664353038351331
+      snowfall_overlay_tile_medium_78: 298842646213650762
+      snowfall_overlay_tile_medium_79: 4744850228795093641
+      snowfall_overlay_tile_medium_8: 6364495199400420134
+      snowfall_overlay_tile_medium_80: 8973568945744185392
+      snowfall_overlay_tile_medium_81: -7120945465439087435
+      snowfall_overlay_tile_medium_82: -4465771503829711806
+      snowfall_overlay_tile_medium_83: 6729491817563647332
+      snowfall_overlay_tile_medium_84: 5815570760936308014
+      snowfall_overlay_tile_medium_85: -6828821542249479182
+      snowfall_overlay_tile_medium_86: 6972540636196171767
+      snowfall_overlay_tile_medium_87: 1425747800029702795
+      snowfall_overlay_tile_medium_88: -1458266587464067184
+      snowfall_overlay_tile_medium_89: -5715517011304454960
+      snowfall_overlay_tile_medium_9: -6720591326671005565
+      snowfall_overlay_tile_medium_90: 2346736140673053111
+      snowfall_overlay_tile_medium_91: 7291053115571340472
+      snowfall_overlay_tile_medium_92: 9171449525562015654
+      snowfall_overlay_tile_medium_93: -6655356476231038340
+      snowfall_overlay_tile_medium_94: 6307633224284982111
+      snowfall_overlay_tile_medium_95: -4641867053182598800
+      snowfall_overlay_tile_medium_96: -209647655616537440
+      snowfall_overlay_tile_medium_97: 4390215596349901178
+      snowfall_overlay_tile_medium_98: 4456316542446369918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

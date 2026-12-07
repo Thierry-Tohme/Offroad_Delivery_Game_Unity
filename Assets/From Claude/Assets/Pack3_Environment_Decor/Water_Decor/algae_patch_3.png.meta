@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: b4f76431cab2f204fb0db8fea85feab9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8288205279226527496
+    second: algae_patch_3_0
+  - first:
+      213: 7874539769766522477
+    second: algae_patch_3_1
+  - first:
+      213: 5213216861969498093
+    second: algae_patch_3_2
+  - first:
+      213: 8958236622790072117
+    second: algae_patch_3_3
+  - first:
+      213: 8088931112929554736
+    second: algae_patch_3_4
+  - first:
+      213: 5946644152314331100
+    second: algae_patch_3_5
+  - first:
+      213: 795764858553180876
+    second: algae_patch_3_6
+  - first:
+      213: -6958014523694197825
+    second: algae_patch_3_7
+  - first:
+      213: -1873238872764205668
+    second: algae_patch_3_8
+  - first:
+      213: 8147218473617747994
+    second: algae_patch_3_9
+  - first:
+      213: -2288648468162455032
+    second: algae_patch_3_10
+  - first:
+      213: -1472719081369336267
+    second: algae_patch_3_11
+  - first:
+      213: 4957455591703981723
+    second: algae_patch_3_12
+  - first:
+      213: 5198144375447563718
+    second: algae_patch_3_13
+  - first:
+      213: 9013902573445350087
+    second: algae_patch_3_14
+  - first:
+      213: 3448558719419080676
+    second: algae_patch_3_15
+  - first:
+      213: -7799992529312138564
+    second: algae_patch_3_16
+  - first:
+      213: -8640240947660660779
+    second: algae_patch_3_17
+  - first:
+      213: -6027725115267259635
+    second: algae_patch_3_18
+  - first:
+      213: 7076230593335183494
+    second: algae_patch_3_19
+  - first:
+      213: -7639430150722958235
+    second: algae_patch_3_20
+  - first:
+      213: 8763958157825473114
+    second: algae_patch_3_21
+  - first:
+      213: -2751878142014960713
+    second: algae_patch_3_22
+  - first:
+      213: 6613901703393214464
+    second: algae_patch_3_23
+  - first:
+      213: 961761698915734871
+    second: algae_patch_3_24
+  - first:
+      213: -5871179411660686779
+    second: algae_patch_3_25
+  - first:
+      213: 7352785416534843792
+    second: algae_patch_3_26
+  - first:
+      213: -1013111476389481526
+    second: algae_patch_3_27
+  - first:
+      213: 5454713976130902589
+    second: algae_patch_3_28
+  - first:
+      213: -2998857763142402529
+    second: algae_patch_3_29
+  - first:
+      213: -3962918324238240897
+    second: algae_patch_3_30
+  - first:
+      213: 3158479195169465003
+    second: algae_patch_3_31
+  - first:
+      213: 2829188370990644710
+    second: algae_patch_3_32
+  - first:
+      213: -2874818176063098008
+    second: algae_patch_3_33
+  - first:
+      213: 5421606810319616378
+    second: algae_patch_3_34
+  - first:
+      213: 4127486893594089848
+    second: algae_patch_3_35
+  - first:
+      213: 2929615825261294856
+    second: algae_patch_3_36
+  - first:
+      213: 7508612068467444961
+    second: algae_patch_3_37
+  - first:
+      213: -5026773872003088424
+    second: algae_patch_3_38
+  - first:
+      213: -8525826329402744222
+    second: algae_patch_3_39
+  - first:
+      213: 5238898277259885747
+    second: algae_patch_3_40
+  - first:
+      213: -6101685196848211931
+    second: algae_patch_3_41
+  - first:
+      213: 1945097618787537917
+    second: algae_patch_3_42
+  - first:
+      213: -6290975336445883475
+    second: algae_patch_3_43
+  - first:
+      213: 7137701095575399957
+    second: algae_patch_3_44
+  - first:
+      213: 2423621272926825610
+    second: algae_patch_3_45
+  - first:
+      213: 8240974969212666498
+    second: algae_patch_3_46
+  - first:
+      213: -6938835971638950353
+    second: algae_patch_3_47
+  - first:
+      213: 4420412543100738031
+    second: algae_patch_3_48
+  - first:
+      213: 3477912830995732094
+    second: algae_patch_3_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: algae_patch_3_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 115
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f08f2a16316afc80800000000000000
+      internalID: -8288205279226527496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 130
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eae92133cf74d60800000000000000
+      internalID: 7874539769766522477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 140
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defb4ca7d11195840800000000000000
+      internalID: 5213216861969498093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_3
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 88
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5371c43eebc025c70800000000000000
+      internalID: 8958236622790072117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_4
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 124
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03175ce7df7a14070800000000000000
+      internalID: 8088931112929554736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_5
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 102
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf79509959b68250800000000000000
+      internalID: 5946644152314331100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_6
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 108
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc22dc63cef1b0b00800000000000000
+      internalID: 795764858553180876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 98
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3d235e7aa207f90800000000000000
+      internalID: -6958014523694197825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 103
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95bf698b2be006e0800000000000000
+      internalID: -1873238872764205668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 90
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a107c73390cb01170800000000000000
+      internalID: 8147218473617747994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 65
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a5f6f08561d30e0800000000000000
+      internalID: -2288648468162455032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_11
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 100
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5368a0d5cc9df8be0800000000000000
+      internalID: -1472719081369336267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_12
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 99
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e2a4d489b6cc440800000000000000
+      internalID: 4957455591703981723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 77
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd2fbdb4c4832840800000000000000
+      internalID: 5198144375447563718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_14
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 76
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2803202a0d71d70800000000000000
+      internalID: 9013902573445350087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_15
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 53
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efdc0252edbbdf20800000000000000
+      internalID: 3448558719419080676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_16
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 80
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba36a7ee1cd0c390800000000000000
+      internalID: -7799992529312138564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_17
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 77
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfd6e4d2a2b71880800000000000000
+      internalID: -8640240947660660779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_18
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 85
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d036bc4a1f7395ca0800000000000000
+      internalID: -6027725115267259635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 70
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688ce70bb32d33260800000000000000
+      internalID: 7076230593335183494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 65
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ccfbbd0ca4bf590800000000000000
+      internalID: -7639430150722958235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_21
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 54
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5af297d285df9970800000000000000
+      internalID: 8763958157825473114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_22
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb4900f86d5fc9d0800000000000000
+      internalID: -2751878142014960713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_23
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 72
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0008a1aae8c49cb50800000000000000
+      internalID: 6613901703393214464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_24
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 65
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755d2766b2dd85d00800000000000000
+      internalID: 961761698915734871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_25
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 41
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ab0639e61658ea0800000000000000
+      internalID: -5871179411660686779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 58
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0916b3e21675a0660800000000000000
+      internalID: 7352785416534843792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_27
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 65
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3feebda74b0f1f0800000000000000
+      internalID: -1013111476389481526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_28
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a14a2067903bb40800000000000000
+      internalID: 5454713976130902589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_29
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 57
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e79f7c0cae166d0800000000000000
+      internalID: -2998857763142402529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_30
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 40
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73b4e1d7c2e009c0800000000000000
+      internalID: -3962918324238240897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_31
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 31
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2a98af71c25db20800000000000000
+      internalID: 3158479195169465003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 21
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed309f65db434720800000000000000
+      internalID: 2829188370990644710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_33
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 32
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8633ceda9189a18d0800000000000000
+      internalID: -2874818176063098008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_34
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 50
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7970f84baa6d3b40800000000000000
+      internalID: 5421606810319616378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_35
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 43
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87991cb1677c74930800000000000000
+      internalID: 4127486893594089848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_36
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 30
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805ff01421618a820800000000000000
+      internalID: 2929615825261294856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_37
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 29
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec8639d4e2f33860800000000000000
+      internalID: 7508612068467444961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_38
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 20
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df7a01ebcf4d3ab0800000000000000
+      internalID: -5026773872003088424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_39
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 25
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262e64b002e2ea980800000000000000
+      internalID: -8525826329402744222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_40
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 29
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc3b7ee93e44b840800000000000000
+      internalID: 5238898277259885747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_41
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 21
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5285a9e34a5725ba0800000000000000
+      internalID: -6101685196848211931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_42
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 27
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df31a4d8aff5efa10800000000000000
+      internalID: 1945097618787537917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_43
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 31
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab46643347f1b8a0800000000000000
+      internalID: -6290975336445883475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_44
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 10
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e20ba44553e0360800000000000000
+      internalID: 7137701095575399957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 19
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c22e2f4be62a120800000000000000
+      internalID: 2423621272926825610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_46
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2828eca6213dd5270800000000000000
+      internalID: 8240974969212666498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_47
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 13
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2602c3827d44bf90800000000000000
+      internalID: -6938835971638950353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_48
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe95330a9c5785d30800000000000000
+      internalID: 4420412543100738031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: algae_patch_3_49
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 8
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7616430b47044030800000000000000
+      internalID: 3477912830995732094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      algae_patch_3_0: -8288205279226527496
+      algae_patch_3_1: 7874539769766522477
+      algae_patch_3_10: -2288648468162455032
+      algae_patch_3_11: -1472719081369336267
+      algae_patch_3_12: 4957455591703981723
+      algae_patch_3_13: 5198144375447563718
+      algae_patch_3_14: 9013902573445350087
+      algae_patch_3_15: 3448558719419080676
+      algae_patch_3_16: -7799992529312138564
+      algae_patch_3_17: -8640240947660660779
+      algae_patch_3_18: -6027725115267259635
+      algae_patch_3_19: 7076230593335183494
+      algae_patch_3_2: 5213216861969498093
+      algae_patch_3_20: -7639430150722958235
+      algae_patch_3_21: 8763958157825473114
+      algae_patch_3_22: -2751878142014960713
+      algae_patch_3_23: 6613901703393214464
+      algae_patch_3_24: 961761698915734871
+      algae_patch_3_25: -5871179411660686779
+      algae_patch_3_26: 7352785416534843792
+      algae_patch_3_27: -1013111476389481526
+      algae_patch_3_28: 5454713976130902589
+      algae_patch_3_29: -2998857763142402529
+      algae_patch_3_3: 8958236622790072117
+      algae_patch_3_30: -3962918324238240897
+      algae_patch_3_31: 3158479195169465003
+      algae_patch_3_32: 2829188370990644710
+      algae_patch_3_33: -2874818176063098008
+      algae_patch_3_34: 5421606810319616378
+      algae_patch_3_35: 4127486893594089848
+      algae_patch_3_36: 2929615825261294856
+      algae_patch_3_37: 7508612068467444961
+      algae_patch_3_38: -5026773872003088424
+      algae_patch_3_39: -8525826329402744222
+      algae_patch_3_4: 8088931112929554736
+      algae_patch_3_40: 5238898277259885747
+      algae_patch_3_41: -6101685196848211931
+      algae_patch_3_42: 1945097618787537917
+      algae_patch_3_43: -6290975336445883475
+      algae_patch_3_44: 7137701095575399957
+      algae_patch_3_45: 2423621272926825610
+      algae_patch_3_46: 8240974969212666498
+      algae_patch_3_47: -6938835971638950353
+      algae_patch_3_48: 4420412543100738031
+      algae_patch_3_49: 3477912830995732094
+      algae_patch_3_5: 5946644152314331100
+      algae_patch_3_6: 795764858553180876
+      algae_patch_3_7: -6958014523694197825
+      algae_patch_3_8: -1873238872764205668
+      algae_patch_3_9: 8147218473617747994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

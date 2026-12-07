@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: fd556bafde08ef94bb9bd75fdd503829
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7830423473172142055
+    second: cluster_riverbank_decor_0
+  - first:
+      213: 8520659100875282018
+    second: cluster_riverbank_decor_1
+  - first:
+      213: -7348222015111965342
+    second: cluster_riverbank_decor_2
+  - first:
+      213: -5117161506569425864
+    second: cluster_riverbank_decor_3
+  - first:
+      213: -548573118031137088
+    second: cluster_riverbank_decor_4
+  - first:
+      213: -2512207778389873204
+    second: cluster_riverbank_decor_5
+  - first:
+      213: -6182133265456356685
+    second: cluster_riverbank_decor_6
+  - first:
+      213: 1303930541893768303
+    second: cluster_riverbank_decor_7
+  - first:
+      213: -4789009037229323068
+    second: cluster_riverbank_decor_8
+  - first:
+      213: -217118514769078998
+    second: cluster_riverbank_decor_9
+  - first:
+      213: -7757960163621870530
+    second: cluster_riverbank_decor_10
+  - first:
+      213: -6507848245524607918
+    second: cluster_riverbank_decor_11
+  - first:
+      213: 301395780290190000
+    second: cluster_riverbank_decor_12
+  - first:
+      213: 628299185415425887
+    second: cluster_riverbank_decor_13
+  - first:
+      213: -4135003539492528771
+    second: cluster_riverbank_decor_14
+  - first:
+      213: 1828420620408596812
+    second: cluster_riverbank_decor_15
+  - first:
+      213: -2581797264539790819
+    second: cluster_riverbank_decor_16
+  - first:
+      213: 1024388346925675425
+    second: cluster_riverbank_decor_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 97
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918a1b8a65fb45390800000000000000
+      internalID: -7830423473172142055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 237
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266dedfce467f3670800000000000000
+      internalID: 8520659100875282018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 170
+        width: 190
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265db82820fd50a90800000000000000
+      internalID: -7348222015111965342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 264
+        width: 103
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c60aeb8b03cf8b0800000000000000
+      internalID: -5117161506569425864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 244
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6fc66d7a31368f0800000000000000
+      internalID: -548573118031137088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_5
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 226
+        width: 149
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd2917f558d22dd0800000000000000
+      internalID: -2512207778389873204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_6
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 191
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b22956ac86a43aa0800000000000000
+      internalID: -6182133265456356685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 79
+        width: 118
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f645c595bed781210800000000000000
+      internalID: 1303930541893768303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_8
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 193
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc8fc567a50a8db0800000000000000
+      internalID: -4789009037229323068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_9
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 167
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2557057cd3acfcf0800000000000000
+      internalID: -217118514769078998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_10
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 140
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34efa9a550365490800000000000000
+      internalID: -7757960163621870530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 197
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c4b51308a7fa5a0800000000000000
+      internalID: -6507848245524607918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_12
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 107
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba9ff48dd5ce2400800000000000000
+      internalID: 301395780290190000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_13
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 59
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f8a5fb7ca28b800800000000000000
+      internalID: 628299185415425887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_14
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 10
+        width: 116
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d909360348d96c0800000000000000
+      internalID: -4135003539492528771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_15
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 63
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49247beddadf5910800000000000000
+      internalID: 1828420620408596812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_16
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 184
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12d70d111d9b2cd0800000000000000
+      internalID: -2581797264539790819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_riverbank_decor_17
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 34
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3fd8a26cb573e00800000000000000
+      internalID: 1024388346925675425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_riverbank_decor_0: -7830423473172142055
+      cluster_riverbank_decor_1: 8520659100875282018
+      cluster_riverbank_decor_10: -7757960163621870530
+      cluster_riverbank_decor_11: -6507848245524607918
+      cluster_riverbank_decor_12: 301395780290190000
+      cluster_riverbank_decor_13: 628299185415425887
+      cluster_riverbank_decor_14: -4135003539492528771
+      cluster_riverbank_decor_15: 1828420620408596812
+      cluster_riverbank_decor_16: -2581797264539790819
+      cluster_riverbank_decor_17: 1024388346925675425
+      cluster_riverbank_decor_2: -7348222015111965342
+      cluster_riverbank_decor_3: -5117161506569425864
+      cluster_riverbank_decor_4: -548573118031137088
+      cluster_riverbank_decor_5: -2512207778389873204
+      cluster_riverbank_decor_6: -6182133265456356685
+      cluster_riverbank_decor_7: 1303930541893768303
+      cluster_riverbank_decor_8: -4789009037229323068
+      cluster_riverbank_decor_9: -217118514769078998
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

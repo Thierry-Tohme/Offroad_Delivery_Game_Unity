@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 7e2c111d6d28e54459a56a13a0dcad2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6219549431897290569
+    second: cluster_pasture_cows_0
+  - first:
+      213: -591046252877125289
+    second: cluster_pasture_cows_1
+  - first:
+      213: -3098625526490227683
+    second: cluster_pasture_cows_2
+  - first:
+      213: 636434403366597347
+    second: cluster_pasture_cows_3
+  - first:
+      213: 7770083835280920507
+    second: cluster_pasture_cows_4
+  - first:
+      213: -6976883268455427739
+    second: cluster_pasture_cows_5
+  - first:
+      213: -3952535930603776523
+    second: cluster_pasture_cows_6
+  - first:
+      213: -5076002777002553723
+    second: cluster_pasture_cows_7
+  - first:
+      213: -7786277702776818763
+    second: cluster_pasture_cows_8
+  - first:
+      213: -2317195487029521328
+    second: cluster_pasture_cows_9
+  - first:
+      213: -3967754195461738608
+    second: cluster_pasture_cows_10
+  - first:
+      213: 3846778446353544353
+    second: cluster_pasture_cows_11
+  - first:
+      213: -8613033521897203979
+    second: cluster_pasture_cows_12
+  - first:
+      213: -5172268929895059997
+    second: cluster_pasture_cows_13
+  - first:
+      213: -4650096350217563266
+    second: cluster_pasture_cows_14
+  - first:
+      213: -3753123765072262202
+    second: cluster_pasture_cows_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_pasture_cows_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 461
+        width: 628
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94778377147405650800000000000000
+      internalID: 6219549431897290569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 447
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759ee63809e2cc7f0800000000000000
+      internalID: -591046252877125289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_2
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 348
+        width: 80
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c979930887ff4d0800000000000000
+      internalID: -3098625526490227683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 320
+        width: 129
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2f087c7b115d800800000000000000
+      internalID: 636434403366597347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_4
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 454
+        width: 97
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf8cec9412e4db60800000000000000
+      internalID: 7770083835280920507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 340
+        width: 80
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5611958e1a12d2f90800000000000000
+      internalID: -6976883268455427739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_6
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 379
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5d4663385c529c0800000000000000
+      internalID: -3952535930603776523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 0
+        width: 355
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ecddd3e5a6e89b0800000000000000
+      internalID: -5076002777002553723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 153
+        width: 171
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3717bcea591f390800000000000000
+      internalID: -7786277702776818763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_9
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 284
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05497784bfaa7dfd0800000000000000
+      internalID: -2317195487029521328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_10
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 248
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fef6fc494bfe8c0800000000000000
+      internalID: -3967754195461738608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 186
+        width: 138
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a43888ad90826530800000000000000
+      internalID: 3846778446353544353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_12
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 156
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f619c845ab587880800000000000000
+      internalID: -8613033521897203979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_13
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 119
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eda0d6efc86838b0800000000000000
+      internalID: -5172268929895059997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_14
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 39
+        width: 63
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7311f9b10a877fb0800000000000000
+      internalID: -4650096350217563266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_pasture_cows_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 5
+        width: 71
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb8ac012d93aebc0800000000000000
+      internalID: -3753123765072262202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_pasture_cows_0: 6219549431897290569
+      cluster_pasture_cows_1: -591046252877125289
+      cluster_pasture_cows_10: -3967754195461738608
+      cluster_pasture_cows_11: 3846778446353544353
+      cluster_pasture_cows_12: -8613033521897203979
+      cluster_pasture_cows_13: -5172268929895059997
+      cluster_pasture_cows_14: -4650096350217563266
+      cluster_pasture_cows_15: -3753123765072262202
+      cluster_pasture_cows_2: -3098625526490227683
+      cluster_pasture_cows_3: 636434403366597347
+      cluster_pasture_cows_4: 7770083835280920507
+      cluster_pasture_cows_5: -6976883268455427739
+      cluster_pasture_cows_6: -3952535930603776523
+      cluster_pasture_cows_7: -5076002777002553723
+      cluster_pasture_cows_8: -7786277702776818763
+      cluster_pasture_cows_9: -2317195487029521328
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 38864798d3dae1e48bdc649d10a32c57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1139557783695215589
+    second: cluster_ruins_cluster_0
+  - first:
+      213: 213087817065867187
+    second: cluster_ruins_cluster_1
+  - first:
+      213: 2664601593837161330
+    second: cluster_ruins_cluster_2
+  - first:
+      213: -8725750674934217645
+    second: cluster_ruins_cluster_3
+  - first:
+      213: 421731813786625173
+    second: cluster_ruins_cluster_4
+  - first:
+      213: -8347946271322663184
+    second: cluster_ruins_cluster_5
+  - first:
+      213: -1246550409848270329
+    second: cluster_ruins_cluster_6
+  - first:
+      213: 8001242176246092543
+    second: cluster_ruins_cluster_7
+  - first:
+      213: -2187743929759106871
+    second: cluster_ruins_cluster_8
+  - first:
+      213: 6949916686283210257
+    second: cluster_ruins_cluster_9
+  - first:
+      213: 5899277994247935035
+    second: cluster_ruins_cluster_10
+  - first:
+      213: 1571332927119606976
+    second: cluster_ruins_cluster_11
+  - first:
+      213: -1442478581098295308
+    second: cluster_ruins_cluster_12
+  - first:
+      213: 5895084510773171036
+    second: cluster_ruins_cluster_13
+  - first:
+      213: -7647214360356966140
+    second: cluster_ruins_cluster_14
+  - first:
+      213: -8082674501848227686
+    second: cluster_ruins_cluster_15
+  - first:
+      213: 8335009489591622121
+    second: cluster_ruins_cluster_16
+  - first:
+      213: -8099073082081047404
+    second: cluster_ruins_cluster_17
+  - first:
+      213: -8373456873957850711
+    second: cluster_ruins_cluster_18
+  - first:
+      213: 2033103396573169534
+    second: cluster_ruins_cluster_19
+  - first:
+      213: -6961829211156222923
+    second: cluster_ruins_cluster_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 392
+        width: 235
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b0ddbb3a7f20f0800000000000000
+      internalID: -1139557783695215589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 237
+        width: 375
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7ac2a9d3a05f200800000000000000
+      internalID: 213087817065867187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_2
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 504
+        width: 83
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8a9c28019af420800000000000000
+      internalID: 2664601593837161330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_3
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 505
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354cbedfdf7e7e680800000000000000
+      internalID: -8725750674934217645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_4
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 497
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594ab37a9da4ad500800000000000000
+      internalID: 421731813786625173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_5
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 479
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f614c57813262c80800000000000000
+      internalID: -8347946271322663184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 122
+        width: 220
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702506ab10d53bee0800000000000000
+      internalID: -1246550409848270329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_7
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 306
+        width: 176
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2950ded5f1a0f60800000000000000
+      internalID: 8001242176246092543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_8
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 207
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8f03fac7293a1e0800000000000000
+      internalID: -2187743929759106871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 85
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e78786760137060800000000000000
+      internalID: 6949916686283210257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_10
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 18
+        width: 341
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b345d6e74127ed150800000000000000
+      internalID: 5899277994247935035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_11
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 159
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4c6d0d8fe7ec510800000000000000
+      internalID: 1571332927119606976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_12
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 158
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffc6818f594bfbe0800000000000000
+      internalID: -1442478581098295308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_13
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 146
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53da89012c8fc150800000000000000
+      internalID: 5895084510773171036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_14
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 109
+        width: 100
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40138a15e03afd590800000000000000
+      internalID: -7647214360356966140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90aa3a4d5294df80800000000000000
+      internalID: -8082674501848227686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_16
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 30
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e95e9258f6eba370800000000000000
+      internalID: 8335009489591622121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_17
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 29
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c81ac41ff4a9f80800000000000000
+      internalID: -8099073082081047404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_18
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 14
+        width: 166
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a180bd66518bcb80800000000000000
+      internalID: -8373456873957850711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_19
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1
+        width: 121
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77426074c8073c10800000000000000
+      internalID: 2033103396573169534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cluster_ruins_cluster_20
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 0
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c6812c73d926f90800000000000000
+      internalID: -6961829211156222923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cluster_ruins_cluster_0: -1139557783695215589
+      cluster_ruins_cluster_1: 213087817065867187
+      cluster_ruins_cluster_10: 5899277994247935035
+      cluster_ruins_cluster_11: 1571332927119606976
+      cluster_ruins_cluster_12: -1442478581098295308
+      cluster_ruins_cluster_13: 5895084510773171036
+      cluster_ruins_cluster_14: -7647214360356966140
+      cluster_ruins_cluster_15: -8082674501848227686
+      cluster_ruins_cluster_16: 8335009489591622121
+      cluster_ruins_cluster_17: -8099073082081047404
+      cluster_ruins_cluster_18: -8373456873957850711
+      cluster_ruins_cluster_19: 2033103396573169534
+      cluster_ruins_cluster_2: 2664601593837161330
+      cluster_ruins_cluster_20: -6961829211156222923
+      cluster_ruins_cluster_3: -8725750674934217645
+      cluster_ruins_cluster_4: 421731813786625173
+      cluster_ruins_cluster_5: -8347946271322663184
+      cluster_ruins_cluster_6: -1246550409848270329
+      cluster_ruins_cluster_7: 8001242176246092543
+      cluster_ruins_cluster_8: -2187743929759106871
+      cluster_ruins_cluster_9: 6949916686283210257
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
