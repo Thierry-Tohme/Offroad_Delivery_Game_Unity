@@ -6,7 +6,7 @@ public class CargoCollision : MonoBehaviour
     [SerializeField] CargoRoute cargoRoute;
     [SerializeField] SpriteRenderer cargoIcon;        // child object on the truck
     [SerializeField] Sprite[] cargoSprites;           // one sprite per cargo type
-    [SerializeField] ParticleSystem pickupParticles;  // visible pickup feedback
+    [SerializeField] ParticleSystem deliveryParticles;  // visible pickup feedback
 
     [Header("Rules")]
     [SerializeField, Min(1)] int deliveryGoal = 15;   // 5 cargo sites x 3 deliveries
@@ -59,10 +59,7 @@ public class CargoCollision : MonoBehaviour
         cargoRoute.OnCargoPickedUp();
         ShowCargoIcon(cargoRoute.CurrentCargoType);
 
-        if (pickupParticles != null)
-        {
-            pickupParticles.Play();
-        }
+     
     }
 
     void TryDeliver(Transform site)
@@ -76,6 +73,10 @@ public class CargoCollision : MonoBehaviour
         hasCargo = false;
         deliveriesCompleted++;      // the only place deliveries are counted
         HideCargoIcon();
+        if (deliveryParticles != null)
+        {
+            deliveryParticles.Play();
+        }
     }
 
     void ShowCargoIcon(int cargoType)
